@@ -1,0 +1,648 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Electronics Final V7 - Full Explanation</title><link rel="stylesheet" href="assets/style.css">  <link rel="stylesheet" href="assets/v7_smooth.css">
+</head><body>
+<div class="layout"><aside class="sidebar"><div class="brand">⚡ Electronics Final V7<small>شرح كامل - ألوان فاتحة - قوانين عربي/English</small></div><input class="search" placeholder="ابحث: diode, BJT, كارنوه..." oninput="searchSite(this.value)"><ul class="nav">
+<li><a href="#top">الرئيسية</a></li>
+<li><a href="#plan">خطة المذاكرة</a></li>
+<li><a href="#playbook">طرق الحل السهلة</a></li>
+<li><a href="#w1">Week 1</a></li>
+<li><a href="#w2">Week 2</a></li>
+<li><a href="#w3">Week 3</a></li>
+<li><a href="#w4">Week 4</a></li>
+<li><a href="#w5">Week 5</a></li>
+<li><a href="#w6">Week 6</a></li>
+<li><a href="#w7">Week 7</a></li>
+<li><a href="#w8">Week 8</a></li>
+<li><a href="#w9">Week 9</a></li>
+<li><a href="#w10">Week 10</a></li>
+<li><a href="#formulas">القوانين عربي/English</a></li>
+<li><a href="#quizzes">الكويزات بتقيس إيه</a></li>
+<li><a href="#practice">أسئلة تحلها</a></li>
+<li><a href="#videos">الفيديوهات</a></li>
+<li><a href="#materials">الملفات PDF</a></li>
+</ul><div class="box"><b>طريقة استخدام سريعة</b><p>اقرأ شرح المحاضرة، حل المثال، افتح الكويز الخاص بها، وبعدها علمها خلصانة.</p></div></aside><main class="main">
+<div class="stickybar"><div class="progress-wrap"><div class="progress" id="prog"></div></div><div class="muted" id="progText">0 / 0 محاضرات خلصانة</div></div>
+<section class="hero" id="top">
+  <h1>⚡ Electronics Final - شرح كامل محاضرة بمحاضرة</h1>
+  <p>النسخة V5 دي معمولة مخصوص عشان متبقاش تلخيص، ومعاها صفحة V4 تفصيلية جداً: شرح الفكرة، المصطلحات، القوانين بالعربي والإنجليزي، طرق الحل السهلة، كويزات بتقولك بتختبر إيه، وأسئلة تدريبية تحلها قبل الامتحان. التصميم فاتح وهادي عشان المذاكرة الطويلة.</p>
+  <div class="pillrow"><span class="pill">Light theme</span><span class="pill">Full lecture explanations</span><span class="pill">Arabic + English formulas</span><span class="pill">Quiz bank + practice</span><span class="pill">Works offline</span></div>
+  <div class="toolbar"><button class="btn" onclick="expandAll()">افتح كل الإجابات</button><button class="btn" onclick="collapseAll()">اقفل الإجابات</button><button class="btn" onclick="printPage()">اطبع / Save as PDF</button></div>
+<div class="speed-note"><b>⚡ نسخة V7 Smooth:</b> نفس الشرح والتفاصيل، بس حركة أخف، Scroll أنعم، Search أسرع، وتأثيرات أقل على الموبايل. لو جهازك ضعيف اضغط زر <b>Lite</b> من الشريط العلوي.</div>
+
+
+<a class="deep-link" href="detailed_notes.html"><h3>افتح الشرح التفصيلي جداً V4</h3><p>شرح أطول لكل محاضرة: الفكرة من الصفر، المصطلحات، القوانين عربي/English، أمثلة، خطوات حل، وكويزات بتوضح بتختبر إيه.</p></a>
+
+<a class="deep-link" href="bonus_tools.html"><h3>🔥 إضافات V5 من عندي</h3><p>خطة ليلة الامتحان، مشخّص نوع السؤال، أخطاء قاتلة، قوالب حل، فلاش كاردز، Mini calculators، وبنك أسئلة إضافي.</p></a>
+<a class="deep-link" href="question_bank.html"><h3>بنك أسئلة V5</h3><p>أسئلة إضافية بإجابات مخفية: حل الأول، بعدين افتح الإجابة.</p></a>
+<a class="deep-link" href="printable_cheatsheet.html"><h3>Cheat Sheet للطباعة</h3><p>القوانين والخطوات في صفحة خفيفة تصلح للطباعة أو Save as PDF.</p></a>
+<a class="deep-link" href="SUPER_DETAILED_NOTES.txt"><h3>نسخة نصية للموبايل</h3><p>ملف TXT طويل للشرح التفصيلي لو عايز تقرأ بدون تصميم أو تنسخ منه.</p></a>
+</section>
+<section class="week" id="plan"><h2>خطة مذاكرة ليلة الامتحان</h2><p class="subtitle">رتب وقتك حسب قوة كل جزء في الامتحان. لو وقتك قليل، ركز على المسائل والقوانين والجداول.</p><div class="grid">
+<div class="card"><h4>1) Analog أساسيات</h4><p>Semiconductors ثم Diodes. افهم depletion وbiasing لأنهم أساس BJT وJFET.</p></div>
+<div class="card"><h4>2) Transistors</h4><p>BJT modes وactive analysis وQ-point ثم JFET Shockley. دول أسئلة فهم ومسائل.</p></div>
+<div class="card"><h4>3) Op-Amp</h4><p>احفظ rules والقوانين. مسائل op-amp غالباً مباشرة لو كتبت KCL صح.</p></div>
+<div class="card"><h4>4) Digital</h4><p>Truth tables ثم Boolean/K-map ثم adders/subtractors/decoder/flip-flops/registers.</p></div>
+</div><div class="box warn"><b>نصيحة مهمة:</b> لا تحفظ القانون وحده. احفظ "يستخدم إمتى" و"الإشارة معناها إيه". لذلك هتلاقي جدول القوانين فيه العربي والإنجليزي والاستخدام.</div></section>
+
+<section class="week" id="playbook"><h2>طرق الحل السهلة - Problem Solving Playbook</h2><p class="subtitle">دي الخطة اللي تمشي عليها في أي مسألة. اتبع الخطوات بالترتيب وماتقفزش للقانون قبل ما تحدد نوع المسألة.</p><div class="grid">
+<div class="card"><h4>دوائر الدايود DC<br><span class="muted ltr">Diode DC circuits</span></h4><ol>
+<li>حدد اتجاه الدايود: هل anode أعلى من cathode؟</li>
+<li>افترض ON أو OFF.</li>
+<li>لو ON استخدم VD=0.7V للسيليكون أو 0 ideal.</li>
+<li>احسب التيار. إذا التيار موجب في اتجاه الدايود فالفرض صحيح؛ لو سالب فالدايود OFF.</li>
+</ol></div>
+<div class="card"><h4>تحديد منطقة BJT<br><span class="muted ltr">BJT mode identification</span></h4><ol>
+<li>حدد NPN أم PNP.</li>
+<li>احسب/قارن voltages عند E,B,C.</li>
+<li>NPN active يحتاج VB≈VE+0.7 وVC&gt;VB.</li>
+<li>احسب IC(active)=βIB وIC(sat). إذا IC(active)&gt;IC(sat) فالترانزستور saturation.</li>
+</ol></div>
+<div class="card"><h4>ثيفنن<br><span class="muted ltr">Thevenin</span></h4><ol>
+<li>افتح الحمل واحسب Vth.</li>
+<li>اقفل مصادر الجهد وافتح مصادر التيار واحسب Rth.</li>
+<li>استبدل الشبكة بمصدر Vth ومقاومة Rth.</li>
+<li>كمل تحليل الدائرة البسيطة.</li>
+</ol></div>
+<div class="card"><h4>الأوب أمب<br><span class="muted ltr">Op-Amp</span></h4><ol>
+<li>تأكد من وجود negative feedback.</li>
+<li>اكتب i+=i-=0.</li>
+<li>اكتب v+=v-.</li>
+<li>طبق KCL عند node السالب أو الموجب.</li>
+<li>استخرج vo.</li>
+</ol></div>
+<div class="card"><h4>تصميم ديجيتال<br><span class="muted ltr">Logic design</span></h4><ol>
+<li>حدد inputs وoutputs.</li>
+<li>اكتب truth table كاملة.</li>
+<li>استخرج SOP من صفوف output=1 أو POS من output=0.</li>
+<li>بسط Boolean أو K-map.</li>
+<li>ارسم gates أو نفذ NAND/NOR حسب المطلوب.</li>
+</ol></div>
+<div class="card"><h4>كارنو<br><span class="muted ltr">K-map</span></h4><ol>
+<li>ضع 1s في أماكن minterms.</li>
+<li>اعمل أكبر groups بأحجام 1,2,4,8.</li>
+<li>اسمح بالالتفاف حول الأطراف.</li>
+<li>المتغير الذي يتغير داخل group نحذفه.</li>
+<li>اكتب مجموع حدود كل group.</li>
+</ol></div>
+<div class="card"><h4>رسم توقيت الفليب فلوب<br><span class="muted ltr">Flip-flop timing</span></h4><ol>
+<li>حدد نوع trigger: level أم edge.</li>
+<li>لو edge-triggered علم على الedges المطلوبة فقط.</li>
+<li>اقرأ inputs عند كل edge.</li>
+<li>طبق characteristic table.</li>
+<li>ارسم Q ثابتاً بين edges.</li>
+</ol></div>
+</div></section>
+<section class="week" id="w1"><h2>Week 1 - Semiconductors</h2><p class="subtitle">Semiconductors, Intrinsic Semiconductors, Extrinsic Semiconductors</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">تعريف semiconductor ومكانه بين conductor/insulator</span><span class="tag">Si و Ge tetravalent: 4 valence electrons</span><span class="tag">Intrinsic: n = p = ni</span><span class="tag">n-type: electrons majority, p-type: holes majority</span><span class="tag">Mass action law: n p = ni^2</span>
+</div></div>
+<div class="lecture"><h3>1) Classification of Materials - تصنيف المواد</h3><div class="body">
+<p>المواد كهربياً تتقسم إلى ثلاث مجموعات. Conductors مثل النحاس والفضة والألومنيوم تسمح بمرور التيار بسهولة لأن لديها عدد كبير من الإلكترونات الحرة. Insulators مثل الزجاج والبلاستيك والخشب تمنع التيار تقريباً لأن الإلكترونات مرتبطة بقوة ولا توجد carriers حرة كافية. Semiconductors مثل Silicon و Germanium تقع في المنتصف، وتوصيلها يمكن التحكم فيه.</p>
+<p>أهمية semiconductor ليست في أنها توصل فقط، بل في أننا نستطيع تغيير توصيلها بالحرارة أو الضوء أو doping. هذه الخاصية هي التي تسمح بعمل diode و transistor و integrated circuits.</p>
+<div class="formula">Conductivity - التوصيلية: σ</div><div class="formula">Resistivity - المقاومية: ρ = 1/σ</div><div class="formula">Current density - كثافة التيار: J = σE</div>
+<div class="box good"><b>طريقة سهلة:</b> لو المادة توصيلها يزيد بزيادة الحرارة غالباً semiconductor، لأن الحرارة تولد electron-hole pairs.</div>
+<button class="btn" data-done="w1_1" onclick="markDone('w1_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Silicon and Germanium atoms - ذرات السيليكون والجرمانيوم</h3><div class="body">
+<p>Silicon عدده الذري 14 وتوزيعه الإلكتروني 2, 8, 4؛ Germanium عدده الذري 32 وتوزيعه 2, 8, 18, 4. آخر 4 إلكترونات اسمهم valence electrons.</p>
+<p>لأن كل ذرة عندها 4 valence electrons فهي tetravalent. في crystal، كل atom تشارك إلكتروناً مع أربع ذرات مجاورة لتكوين covalent bonds. المشاركة تجعل كل ذرة كأن حولها 8 إلكترونات في shell الخارجي فتكون مستقرة.</p>
+<div class="formula">Silicon: Z = 14 -&gt; 2, 8, 4</div><div class="formula">Germanium: Z = 32 -&gt; 2, 8, 18, 4</div><div class="formula">Tetravalent - رباعي التكافؤ: 4 valence electrons</div>
+<div class="box good"><b>طريقة سهلة:</b> احفظ: Si/Ge = group IV = 4 valence electrons = covalent bonds.</div>
+<button class="btn" data-done="w1_2" onclick="markDone('w1_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) Energy Bands - نطاقات الطاقة</h3><div class="body">
+<p>في atom واحدة مستويات الطاقة discrete. في crystal، تقترب الذرات من بعضها فتتداخل مستويات الطاقة الخارجية وتصبح bands. أهم نطاقين هما valence band و conduction band.</p>
+<p>Valence band يحتوي electrons المرتبطة بالروابط. Conduction band يحتوي electrons الحرة التي تستطيع الحركة وتكوين current. المسافة بينهما تسمى forbidden energy gap أو band gap.</p>
+<div class="formula">Band gap - فجوة الطاقة: EG = EC - EV</div><div class="formula">Electron volt - إلكترون فولت: energy gained by electron through 1 volt</div>
+<div class="box good"><b>طريقة سهلة:</b> أي electron يريد أن يصبح حراً يجب أن يحصل على طاقة تكفي لعبور EG من valence إلى conduction band.</div>
+<button class="btn" data-done="w1_3" onclick="markDone('w1_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Intrinsic Semiconductor - شبه موصل نقي</h3><div class="body">
+<p>Intrinsic يعني semiconductor نقي بدون impurities. عند 0K لا توجد طاقة حرارية كافية، لذلك يعمل كعازل تقريباً. عند room temperature تنكسر بعض covalent bonds وتتولد أزواج electron-hole pairs.</p>
+<p>كل electron ينتقل إلى conduction band يترك hole في valence band، لذلك في intrinsic semiconductor عدد electrons يساوي عدد holes.</p>
+<div class="formula">Intrinsic carrier condition - شرط النقاء: n = p = ni</div><div class="formula">Conductivity - التوصيلية: σ = q(n μn + p μp)</div><div class="formula">For intrinsic - في الحالة النقية: σ = q ni(μn + μp)</div>
+<div class="box good"><b>طريقة سهلة:</b> لو السؤال قال intrinsic، أول جملة في الحل: n = p = ni.</div>
+<button class="btn" data-done="w1_4" onclick="markDone('w1_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>5) Extrinsic Semiconductor and Doping - التطعيم</h3><div class="body">
+<p>Doping هو إضافة impurity قليلة جداً إلى semiconductor لتغيير عدد carriers. لو أضفنا pentavalent atoms مثل Phosphorus يصبح لدينا n-type؛ أربعة إلكترونات تعمل bonds والخامس يبقى free electron.</p>
+<p>لو أضفنا trivalent atoms مثل Boron يصبح لدينا p-type؛ ثلاث إلكترونات تعمل bonds وتبقى vacancy اسمها hole. في n-type الإلكترونات majority والholes minority. في p-type الholes majority والإلكترونات minority.</p>
+<div class="formula">n-type - نوع سالب: n ≈ ND, p = ni²/ND</div><div class="formula">p-type - نوع موجب: p ≈ NA, n = ni²/NA</div><div class="formula">Mass action law - قانون الفعل الكتلي: n p = ni²</div>
+<div class="box good"><b>طريقة سهلة:</b> Donor يعطي electron -&gt; n-type. Acceptor يعمل hole -&gt; p-type.</div>
+<button class="btn" data-done="w1_5" onclick="markDone('w1_5')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>n-type Si عنده ND=10^16 cm^-3 و ni=1.5×10^10. احسب minority holes.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">n≈ND. إذن p=ni²/n=(1.5×10^10)²/10^16=2.25×10^4 cm^-3.</div></div>
+<div class="q"><b>لماذا semiconductor مهم في electronics؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">لأن خواصه الكهربائية قابلة للتحكم بالحرارة وdoping والجهد، فيمكن صنع diode وtransistor وIC.</div></div>
+</div></div></section>
+<section class="week" id="w2"><h2>Week 2 - Diodes: Structure and Operation</h2><p class="subtitle">PN junction, depletion region, forward/reverse bias, V-I characteristics</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">p-side = Anode, n-side = Cathode</span><span class="tag">Depletion region = منطقة خالية من mobile carriers</span><span class="tag">Forward bias يضيق depletion region ويشغل diode</span><span class="tag">Reverse bias يوسع depletion region ويوقف التيار تقريباً</span><span class="tag">Silicon practical drop ≈ 0.7V</span>
+</div></div>
+<div class="lecture"><h3>1) PN Junction Formation - تكوين الوصلة</h3><div class="body">
+<p>عند وضع p-region بجانب n-region تتكون PN junction. في n-region يوجد electrons كثيرة، وفي p-region توجد holes كثيرة. بسبب اختلاف التركيز، تنتشر electrons من n إلى p، وتنتشر holes من p إلى n.</p>
+<p>قرب junction يحدث recombination بين electron وhole. بعد recombination تختفي mobile carriers ويبقى donor ions موجبة ناحية n وacceptor ions سالبة ناحية p.</p>
+<div class="formula">Diode terminals - أطراف الدايود: p = Anode (A), n = Cathode (K)</div>
+<div class="box good"><b>طريقة سهلة:</b> أي سؤال PN junction ابدأ بالتسلسل: diffusion -&gt; recombination -&gt; ions -&gt; depletion -&gt; barrier.</div>
+<button class="btn" data-done="w2_1" onclick="markDone('w2_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Depletion Region and Barrier Potential - منطقة الاستنزاف وجهد الحاجز</h3><div class="body">
+<p>Depletion region هي المنطقة القريبة من junction التي خلت تقريباً من carriers المتحركة. الشحنات الثابتة داخلها تولد electric field يعاكس diffusion.</p>
+<p>هذا المجال يصنع barrier أو wall يمنع carriers من العبور بسهولة. فرق الجهد الناتج يسمى barrier potential. قيمته تعتمد على doping وtemperature ونوع المادة.</p>
+<div class="formula">Barrier potential - جهد الحاجز: VB = VT ln(NA ND / ni²)</div><div class="formula">Thermal voltage - الجهد الحراري: VT ≈ 0.025V at 300K</div>
+<div class="box good"><b>طريقة سهلة:</b> Depletion region تكبر في reverse وتصغر في forward.</div>
+<button class="btn" data-done="w2_2" onclick="markDone('w2_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) Forward Bias - الانحياز الأمامي</h3><div class="body">
+<p>Forward bias يعني توصيل الموجب على anode والسالب على cathode. السالب يدفع electrons في n نحو junction، والموجب يدفع holes في p نحو junction.</p>
+<p>بذلك يقل barrier وتضيق depletion region. عندما يكون الجهد كافياً، تعبر carriers junction ويتكون forward current كبير.</p>
+<div class="formula">Practical silicon diode - دايود سيليكون عملي: VD ≈ 0.7V</div><div class="formula">Practical germanium diode - دايود جرمانيوم: VD ≈ 0.3V</div><div class="formula">Series diode current - تيار دايود مع مقاومة: ID = (VS - VD)/R</div>
+<div class="box good"><b>طريقة سهلة:</b> في الحل: افترض diode ON، ضع VD=0.7V للسيليكون، واحسب current. لو current طلع موجب فالافتراض صح.</div>
+<button class="btn" data-done="w2_3" onclick="markDone('w2_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Reverse Bias - الانحياز العكسي</h3><div class="body">
+<p>Reverse bias يعني توصيل الموجب على cathode والسالب على anode. هذا يسحب majority carriers بعيداً عن junction، فتتسع depletion region.</p>
+<p>يمر تيار صغير جداً بسبب minority carriers يسمى reverse saturation current. لو reverse voltage زاد جداً، يحدث breakdown. في diode عادي قد يتلف، وفي Zener يستخدم للتنظيم.</p>
+<div class="formula">Reverse diode approximation - تقريب الدايود العكسي: ID ≈ 0</div><div class="formula">Breakdown voltage - جهد الانهيار: VBR</div>
+<div class="box good"><b>طريقة سهلة:</b> في reverse، اعتبر الدايود open circuit إلا إذا السؤال ذكر breakdown أو Zener.</div>
+<button class="btn" data-done="w2_4" onclick="markDone('w2_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>5) V-I Characteristic and Models - المنحنى والنماذج</h3><div class="body">
+<p>منحنى V-I يوضح العلاقة بين VD وID. في forward، التيار قليل قبل barrier ثم يزيد بسرعة كبيرة. في reverse، التيار صغير حتى breakdown.</p>
+<p>نماذج الدايود: ideal model يعتبره short في forward وopen في reverse. practical model يضيف drop ثابت. complete model يضيف مقاومة داخلية.</p>
+<div class="formula">Ideal diode - دايود مثالي: ON -&gt; VD=0, OFF -&gt; ID=0</div><div class="formula">Practical diode - دايود عملي: ON -&gt; VD≈0.7V for Si</div><div class="formula">Forward resistance - المقاومة الأمامية: Rf = VD / ID at a point</div>
+<div class="box good"><b>طريقة سهلة:</b> اقرأ صيغة السؤال: ideal يعني VD=0، practical أو silicon يعني VD=0.7V.</div>
+<button class="btn" data-done="w2_5" onclick="markDone('w2_5')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>VS=10V, R=2kΩ, silicon diode forward. احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">ID=(10-0.7)/2000=4.65mA.</div></div>
+<div class="q"><b>دايود عكسي في سلسلة مع مقاومة وبطارية 5V. ما التيار؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">تقريباً صفر لأن diode open في reverse.</div></div>
+</div></div></section>
+<section class="week" id="w3"><h2>Week 3 - Diode Applications + BJT Intro</h2><p class="subtitle">Rectifiers, clippers, clampers, Zener, BJT structure, NPN modes</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Half-wave/full-wave/bridge rectifier</span><span class="tag">Zener regulator: keeps voltage ≈ VZ</span><span class="tag">BJT has E, B, C and types NPN/PNP</span><span class="tag">BEJ و BCJ هما junctions داخل BJT</span><span class="tag">Active/Saturation/Cutoff table</span>
+</div></div>
+<div class="lecture"><h3>1) Rectifiers - المقومات</h3><div class="body">
+<p>Rectifier يحول AC إلى pulsating DC. Half-wave rectifier يستخدم diode واحد، فيمرر نصف الدورة ويمنع النصف الآخر. الناتج نبضات وليس DC ثابت.</p>
+<p>Full-wave rectifier يستخدم نصفي الموجة. في bridge rectifier يمر التيار خلال دايودين كل نصف دورة، لذلك في practical bridge نخصم 2VD من peak.</p>
+<div class="formula">Half-wave average - المتوسط: VDC ≈ Vm/π</div><div class="formula">Full-wave average - المتوسط: VDC ≈ 2Vm/π</div><div class="formula">Bridge peak output - خرج القمة في bridge: Vout,peak ≈ Vm - 2VD</div>
+<div class="box good"><b>طريقة سهلة:</b> ارسم اتجاه التيار في نصف الدورة الموجب ثم السالب، وحدد أي diode ON.</div>
+<button class="btn" data-done="w3_1" onclick="markDone('w3_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Clipper, Clamper, and Zener - قص ونقل وتنظيم</h3><div class="body">
+<p>Clipper circuit يقطع جزءاً من waveform عند مستوى معين. قد يكون series أو parallel، وقد يكون biased clipper لو أضفنا battery لتحديد مستوى القطع.</p>
+<p>Clamper ينقل waveform لأعلى أو لأسفل بدون تغيير شكله تقريباً، باستخدام diode + capacitor + resistor. Zener diode يعمل في reverse breakdown ليحافظ على voltage ثابت تقريباً VZ.</p>
+<div class="formula">Zener regulator - منظم زينر: VO ≈ VZ</div><div class="formula">Zener current - تيار زينر: IZ = IS - IL</div><div class="formula">Power rating - قدرة زينر: PZ = VZ IZ</div>
+<div class="box good"><b>طريقة سهلة:</b> في Zener: احسب تيار المقاومة المصدر، ثم اطرح تيار الحمل، الباقي هو IZ.</div>
+<button class="btn" data-done="w3_2" onclick="markDone('w3_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) BJT Structure - تركيب الترانزستور ثنائي القطبية</h3><div class="body">
+<p>BJT اختصار Bipolar Junction Transistor. كلمة bipolar لأنه يستخدم نوعي carriers: electrons وholes. يوجد نوعان: NPN مكون من n-p-n وPNP مكون من p-n-p.</p>
+<p>له ثلاث مناطق: emitter, base, collector. Emitter heavily doped لحقن carriers. Base رقيقة جداً وlightly doped لتسمح بمرور معظم carriers. Collector moderately doped ويجمع carriers ويتحمل power أكبر.</p>
+<div class="formula">BJT terminals - الأطراف: Emitter (E), Base (B), Collector (C)</div><div class="formula">NPN: n-p-n | PNP: p-n-p</div>
+<div class="box good"><b>طريقة سهلة:</b> تخيل emitter يرسل، base تتحكم، collector يجمع.</div>
+<button class="btn" data-done="w3_3" onclick="markDone('w3_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) BJT Junctions and Modes - وصلات ومناطق التشغيل</h3><div class="body">
+<p>داخل BJT يوجد junction بين base وemitter يسمى BEJ، وjunction بين base وcollector يسمى BCJ. حالة bias لكل junction تحدد mode.</p>
+<p>Active mode: BEJ forward وBCJ reverse، ويستخدم كمكبر. Saturation: BEJ forward وBCJ forward، ويعمل closed switch. Cutoff: الاثنين reverse، ويعمل open switch.</p>
+<div class="formula">Active - تكبير: BEJ Forward, BCJ Reverse</div><div class="formula">Saturation - مفتاح مغلق: BEJ Forward, BCJ Forward</div><div class="formula">Cutoff - مفتاح مفتوح: BEJ Reverse, BCJ Reverse</div>
+<div class="box good"><b>طريقة سهلة:</b> احفظ الجدول: Active = F/R، Saturation = F/F، Cutoff = R/R.</div>
+<button class="btn" data-done="w3_4" onclick="markDone('w3_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>ما نوع BJT الذي يحتوي n regions مفصولتين بp region؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">NPN BJT.</div></div>
+<div class="q"><b>ترانزستور NPN: BEJ forward وBCJ reverse. ما mode والتطبيق؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Active mode ويستخدم amplifier.</div></div>
+</div></div></section>
+<section class="week" id="w4"><h2>Week 4 - BJT Active Mode and Examples</h2><p class="subtitle">BJT simplified, active mode, current relations, problem solving</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">شرح active mode خطوة خطوة</span><span class="tag">IC = βIB و IE = IC + IB</span><span class="tag">α = IC/IE و β = IC/IB</span><span class="tag">VBE≈0.7V for silicon NPN active</span><span class="tag">طريقة تحديد mode بالتحقق من junctions</span>
+</div></div>
+<div class="lecture"><h3>1) Active Mode Operation - تشغيل NPN في منطقة التكبير</h3><div class="body">
+<p>في NPN active mode نجعل BEJ forward: base أعلى من emitter تقريباً 0.7V. ونجعل BCJ reverse: collector أعلى من base.</p>
+<p>Emitter n+ heavily doped يحقن electrons كثيرة داخل base p. لأن base رقيقة وخفيفة التطعيم، نسبة صغيرة فقط تعمل recombination مع holes داخل base. معظم electrons تنجذب إلى collector بسبب الجهد الموجب هناك.</p>
+<div class="formula">Active NPN conditions - شروط NPN active: VBE≈0.7V, VC &gt; VB &gt; VE</div><div class="formula">Collector current - تيار المجمع: IC ≈ β IB</div><div class="formula">Emitter current - تيار الباعث: IE = IC + IB</div>
+<div class="box good"><b>طريقة سهلة:</b> لو NPN active: emitter غالباً ground، base حوالي 0.7V، collector أعلى من base.</div>
+<button class="btn" data-done="w4_1" onclick="markDone('w4_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Current Relations - علاقات التيارات</h3><div class="body">
+<p>Base current صغير لأنه يمثل الإلكترونات التي تعيد الاتحاد داخل base. Collector current كبير لأنه يمثل أغلب electrons التي وصلت إلى collector.</p>
+<p>β أو hFE هو current gain بين collector وbase. α هو النسبة بين collector وemitter، وغالباً قريب من 1 لأن IC قريب من IE.</p>
+<div class="formula">Beta - معامل التكبير: β = IC / IB</div><div class="formula">Alpha - ألفا: α = IC / IE</div><div class="formula">Relation - العلاقة: α = β/(β+1), β = α/(1-α)</div>
+<div class="box good"><b>طريقة سهلة:</b> لو معاك IB وβ: احسب IC=βIB ثم IE=IC+IB. لو معاك IE وα: احسب IC=αIE.</div>
+<button class="btn" data-done="w4_2" onclick="markDone('w4_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) DC Analysis of BJT - تحليل دائرة ترانزستور</h3><div class="body">
+<p>في مسائل DC، ابدأ بفرض mode مناسب. غالباً نبدأ بactive لو circuit amplifier. استخدم VBE≈0.7V للسيليكون، ثم احسب IB من base loop، ثم IC=βIB.</p>
+<p>بعد ذلك احسب VC أو VCE من collector loop. أخيراً تحقق من الشرط: active يحتاج VCE أكبر من VCE(sat) تقريباً 0.2V وأن collector-base reverse. لو لم يتحقق، فالترانزستور saturation.</p>
+<div class="formula">Base loop - حلقة القاعدة: IB = (VBB - VBE)/RB</div><div class="formula">Collector loop - حلقة المجمع: VCE = VCC - IC RC</div><div class="formula">Saturation check - تحقق التشبع: IC(sat) ≈ (VCC - VCE(sat))/RC</div>
+<div class="box good"><b>طريقة سهلة:</b> قارن IC(active)=βIB مع IC(sat). إذا IC(active) أكبر من IC(sat)، الترانزستور لا يستطيع أخذ هذا التيار ويدخل saturation.</div>
+<button class="btn" data-done="w4_3" onclick="markDone('w4_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) BJT as a switch - الترانزستور كمفتاح</h3><div class="body">
+<p>في digital circuits نستخدم BJT غالباً كمفتاح. Cutoff يعني no base current تقريباً، فيكون collector current صفر والمفتاح open. Saturation يعني base current كافٍ جداً، فيصبح VCE صغيراً والمفتاح closed.</p>
+<p>لتشغيل حمل، نختار RB بحيث يوفر base current كافية للتشبع. في التصميم نستخدم forced beta أقل من beta الحقيقي لضمان saturation.</p>
+<div class="formula">Cutoff - قطع: IB≈0, IC≈0</div><div class="formula">Saturation - تشبع: VCE(sat)≈0.2V</div><div class="formula">Forced beta - بيتا إجبارية: βforced = IC(sat)/IB</div>
+<div class="box good"><b>طريقة سهلة:</b> للمفتاح: لا تحاول تخليه active. إما OFF: IB=0، أو ON قوي: IB كافٍ للتشبع.</div>
+<button class="btn" data-done="w4_4" onclick="markDone('w4_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>VBB=5V, RB=10kΩ, β=100, VBE=0.7V. احسب IB وIC في active.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">IB=(5-0.7)/10k=0.43mA. IC=100×0.43mA=43mA.</div></div>
+<div class="q"><b>لو VCC=10V وRC=1kΩ، هل IC=43mA ممكن active؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">IC(sat)≈(10-0.2)/1k=9.8mA. لأن 43mA أكبر من الممكن، إذن transistor saturated.</div></div>
+</div></div></section>
+<section class="week" id="w5"><h2>Week 5 - Small Signal, AC Circuits, Thevenin</h2><p class="subtitle">Small signal model, AC analysis, Thevenin theorem</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Small signal = تغير صغير حول Q-point</span><span class="tag">في AC analysis: DC sources become ground, capacitors short في midband</span><span class="tag">Thevenin: Vth وRth</span><span class="tag">Common emitter يعطي phase shift 180°</span><span class="tag">gain calculations للمراحل</span>
+</div></div>
+<div class="lecture"><h3>1) Small Signal Concept - فكرة الإشارة الصغيرة</h3><div class="body">
+<p>الترانزستور amplifier يحتاج DC bias أولاً لوضعه عند Q-point في active region. بعد ذلك نضيف AC signal صغيرة. التيار والجهد يتحركان حول Q-point بدون خروج من active region.</p>
+<p>Small signal analysis يفصل DC عن AC. أولاً نحل DC للحصول على ICQ، ثم نستخرج parameters مثل re أو gm، ثم نحل AC للحصول على gain.</p>
+<div class="formula">Thermal voltage - الجهد الحراري: VT≈25mV</div><div class="formula">Emitter small-signal resistance - مقاومة الباعث الصغيرة: re≈25mV/IE</div><div class="formula">Transconductance - الموصلية الانتقالية: gm=IC/VT</div>
+<div class="box good"><b>طريقة سهلة:</b> لا تبدأ AC قبل DC. لازم تعرف Q-point أو IC/IE الأول.</div>
+<button class="btn" data-done="w5_1" onclick="markDone('w5_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) AC Equivalent Circuit - الدائرة المكافئة AC</h3><div class="body">
+<p>في midband approximation، coupling capacitors وbypass capacitors تعتبر short للـ AC. مصادر DC مثل VCC تعتبر AC ground لأن جهدها ثابت لا يتغير مع الزمن.</p>
+<p>بعد تحويل الدائرة، نستخدم small-signal model للترانزستور. في common emitter، الخرج على collector يكون inverted بالنسبة للدخل، أي phase shift 180 degrees.</p>
+<div class="formula">Voltage gain CE approximate - كسب الجهد: Av ≈ -RC/re إذا emitter bypassed</div><div class="formula">Negative sign - الإشارة السالبة: 180° phase shift</div><div class="formula">Input resistance - مقاومة الدخول: Rin(base)≈β re</div>
+<div class="box good"><b>طريقة سهلة:</b> في AC: capacitor short، DC source ground، transistor model، ثم حل مقاومات عادي.</div>
+<button class="btn" data-done="w5_2" onclick="markDone('w5_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) Thevenin Theorem - نظرية ثيفنن</h3><div class="body">
+<p>Thevenin يحول أي شبكة خطية ذات طرفين إلى مصدر جهد Vth على التوالي مع مقاومة Rth. يستخدم كثيراً لتبسيط bias network في BJT.</p>
+<p>لحساب Vth: افتح الحمل واحسب الجهد بين الطرفين. لحساب Rth: اقفل مصادر الجهد ideal إلى short وافتح مصادر التيار ideal إلى open، ثم احسب المقاومة المنظورة.</p>
+<div class="formula">Vth - جهد ثيفنن: open-circuit voltage</div><div class="formula">Rth - مقاومة ثيفنن: equivalent resistance with independent sources killed</div><div class="formula">Divider bias: Vth = VCC R2/(R1+R2), Rth = R1 || R2</div>
+<div class="box good"><b>طريقة سهلة:</b> في voltage divider bias: حول R1,R2 إلى Vth وRth، وبعدها تعامل مع base loop أسهل.</div>
+<button class="btn" data-done="w5_3" onclick="markDone('w5_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Solving amplifier questions - طريقة حل مكبرات</h3><div class="body">
+<p>الخطوة الأولى: DC bias لتحصل على ICQ أو IEQ. الثانية: احسب re أو gm. الثالثة: ارسم AC equivalent. الرابعة: احسب Rin وAv وRout.</p>
+<p>لو يوجد أكثر من stage، total voltage gain يساوي حاصل ضرب gains لكل stage، مع مراعاة loading بين المراحل.</p>
+<div class="formula">Total gain - الكسب الكلي: Av,total = Av1 × Av2 × ...</div><div class="formula">Decibel gain - الكسب بالديسيبل: Av(dB)=20log10|Av|</div>
+<div class="box good"><b>طريقة سهلة:</b> لو gain بالسالب، السالب يعني inversion فقط. magnitude هو مقدار التكبير.</div>
+<button class="btn" data-done="w5_4" onclick="markDone('w5_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>IE=2mA. احسب re.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">re≈25mV/2mA=12.5Ω.</div></div>
+<div class="q"><b>Av1=-20 وAv2=-5. احسب total gain والphase.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Av,total=100. الإشارتان السالبتان تعني inversion مرتين، فالخرج النهائي in phase مع الدخل.</div></div>
+</div></div></section>
+<section class="week" id="w6"><h2>Week 6 - BJT Modes, Q-Point, Configurations, Multistage, Op-Amp</h2><p class="subtitle">BJT regions, load line, amplifier configurations, operational amplifiers</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Q-point على load line</span><span class="tag">CE/CB/CC characteristics</span><span class="tag">Multistage gain multiplication</span><span class="tag">Ideal op-amp rules: i+=i-=0, v+=v- with feedback</span><span class="tag">Inverting, non-inverting, summing, differential, integrator, follower formulas</span>
+</div></div>
+<div class="lecture"><h3>1) Q-Point and Load Line - نقطة التشغيل وخط الحمل</h3><div class="body">
+<p>Q-point هي نقطة التشغيل DC للترانزستور بدون AC input. يجب اختيارها داخل active region بحيث تسمح للإشارة بالتأرجح لأعلى ولأسفل بدون clipping.</p>
+<p>Load line يأتي من collector loop: VCE = VCC - IC RC. عند IC=0 يكون VCE=VCC. وعند VCE=0 يكون IC=VCC/RC. نرسم الخط بين النقطتين، وQ-point يقع عليه.</p>
+<div class="formula">Collector loop - حلقة المجمع: VCE = VCC - IC RC</div><div class="formula">Cutoff point - نقطة القطع: IC=0, VCE=VCC</div><div class="formula">Saturation point - نقطة التشبع: VCE≈0, IC≈VCC/RC</div>
+<div class="box good"><b>طريقة سهلة:</b> أفضل Q-point للتكبير الخطي غالباً في منتصف load line تقريباً.</div>
+<button class="btn" data-done="w6_1" onclick="markDone('w6_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) BJT Configurations - توصيلات الترانزستور</h3><div class="body">
+<p>يوجد ثلاث configurations أساسية: Common Emitter, Common Base, Common Collector. كلمة common تعني الطرف المشترك بين input وoutput.</p>
+<p>Common Emitter يعطي voltage gain وcurrent gain كبيرين وphase shift 180°. Common Base له input resistance قليلة جداً وvoltage gain كبير. Common Collector يسمى emitter follower، voltage gain تقريباً 1، input resistance عالية، output resistance منخفضة، ويستخدم buffer.</p>
+<div class="formula">CE - مشترك الباعث: high voltage gain, high current gain, 180° shift</div><div class="formula">CB - مشترك القاعدة: voltage gain high, current gain &lt; 1</div><div class="formula">CC - مشترك المجمع: Av≈1, buffer</div>
+<div class="box good"><b>طريقة سهلة:</b> لو مطلوب buffer: اختار common collector. لو مطلوب amplification عام: common emitter.</div>
+<button class="btn" data-done="w6_2" onclick="markDone('w6_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) Multistage Amplifier - مكبر متعدد المراحل</h3><div class="body">
+<p>عندما لا يكفي gain مرحلة واحدة، نربط مراحل متعددة. خرج المرحلة الأولى يدخل المرحلة الثانية. يجب الانتباه إلى loading: input resistance للمرحلة التالية قد تسحب جزءاً من signal.</p>
+<p>في أبسط مسائل المنهج، total gain هو حاصل ضرب gains. إذا كانت gains بالديسيبل، نجمعها بدلاً من الضرب.</p>
+<div class="formula">Av,total = Av1 × Av2 × Av3</div><div class="formula">Gain in dB total - الديسيبل الكلي: A(dB)total = A1(dB)+A2(dB)+...</div>
+<div class="box good"><b>طريقة سهلة:</b> بالنسبة للعلامة: عدد المراحل inverting لو فردي -&gt; output inverted، لو زوجي -&gt; output in phase.</div>
+<button class="btn" data-done="w6_3" onclick="markDone('w6_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Ideal Op-Amp Basics - أساسيات المكبر العملياتي</h3><div class="body">
+<p>Op-amp له دخلان: inverting (-) و non-inverting (+)، وخرج واحد. في ideal op-amp: input current يساوي صفر تقريباً، open-loop gain لا نهائي، input resistance لا نهائية، output resistance صفر.</p>
+<p>مع negative feedback، القاعدة الذهبية: v+ ≈ v-. هذا لا يعني أن الطرفين short فعلياً؛ بل virtual short لأن feedback يجبر الفرق بينهما تقريباً صفر.</p>
+<div class="formula">Ideal input currents - تيارات الدخل: i+ = i- = 0</div><div class="formula">Virtual short with negative feedback - قصر تخيلي: v+ ≈ v-</div><div class="formula">Output relation open-loop - خرج مفتوح: vo = Aol(v+ - v-)</div>
+<div class="box good"><b>طريقة سهلة:</b> في مسائل op-amp ideal: لا يدخل current للأطراف، وv-=v+ إذا feedback سالب موجود.</div>
+<button class="btn" data-done="w6_4" onclick="markDone('w6_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>5) Op-Amp Circuits - دوائر الأوب أمب المهمة</h3><div class="body">
+<p>Inverting amplifier يدخل signal على الطرف السالب عبر Rin، والطرف الموجب على ground. الكسب سالب: output inverted. Non-inverting يدخل signal على الطرف الموجب والكسب موجب أكبر أو يساوي 1.</p>
+<p>Summing amplifier يجمع عدة inputs غالباً بإشارات سالبة في inverting configuration. Differential amplifier يخرج فرق بين إشارتين. Integrator يستخدم capacitor في feedback فيكون الخرج تكامل الدخل. Voltage follower هو non-inverting gain = 1 ويستخدم buffer.</p>
+<div class="formula">Inverting - مكبر عاكس: Av = vo/vi = -Rf/Rin</div><div class="formula">Non-inverting - غير عاكس: Av = 1 + Rf/R1</div><div class="formula">Summing inverting - جامع عاكس: vo = -Rf(v1/R1 + v2/R2 + ... )</div><div class="formula">Differential - مكبر فرق: vo = (R2/R1)(v2 - v1) when ratios matched</div><div class="formula">Integrator - مكامل: vo = -(1/RC) ∫vi dt</div><div class="formula">Voltage follower - تابع جهد: vo = vi</div>
+<div class="box good"><b>طريقة سهلة:</b> حدد مكان input: لو على (-) غالباً sign سالب. لو على (+) non-inverting sign موجب.</div>
+<button class="btn" data-done="w6_5" onclick="markDone('w6_5')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>Inverting op-amp: Rf=100kΩ وRin=10kΩ وVin=0.2V. احسب Vout.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Av=-100/10=-10. Vout=-2V.</div></div>
+<div class="q"><b>Non-inverting: Rf=9kΩ وR1=1kΩ. احسب gain.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Av=1+9/1=10.</div></div>
+</div></div></section>
+<section class="week" id="w7"><h2>Week 7 - FET and JFET</h2><p class="subtitle">FET basics, JFET structure, operation regions, transfer characteristic</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">FET unipolar and voltage-controlled</span><span class="tag">Terminals: Gate, Source, Drain</span><span class="tag">JFET gate-source junction reverse-biased and IG≈0</span><span class="tag">Ohmic / Constant current / Cutoff regions</span><span class="tag">Shockley equation</span>
+</div></div>
+<div class="lecture"><h3>1) FET vs BJT - الفرق الأساسي</h3><div class="body">
+<p>FET هو Field Effect Transistor. بخلاف BJT الذي يعتمد على electron وholes ويسمى bipolar، FET يعتمد على نوع واحد من carriers في القناة، لذلك يسمى unipolar device.</p>
+<p>FET device يتحكم فيه الجهد وليس التيار. الجهد بين gate وsource يغير عرض channel وبالتالي يتحكم في drain current. لأن gate reverse-biased تقريباً، input current صغير جداً وinput resistance عالية.</p>
+<div class="formula">FET terminals - أطراف FET: Gate (G), Source (S), Drain (D)</div><div class="formula">Voltage-controlled - تحكم بالجهد: VGS controls ID</div><div class="formula">Gate current - تيار البوابة: IG ≈ 0</div>
+<div class="box good"><b>طريقة سهلة:</b> BJT: base current controls collector current. FET: gate voltage controls drain current.</div>
+<button class="btn" data-done="w7_1" onclick="markDone('w7_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) JFET Structure - تركيب JFET</h3><div class="body">
+<p>JFET له نوعان: n-channel وp-channel. في n-channel JFET توجد bar من n-type semiconductor تصل بين source وdrain، وعلى الجانبين مناطق p-type متصلة معاً لتكوين gate.</p>
+<p>في n-channel، التيار التقليدي ID غالباً من drain إلى source، والcarriers الحقيقية electrons تتحرك بالعكس. gate-source junction يجب أن تكون reverse biased لكي لا يدخل gate current تقريباً.</p>
+<div class="formula">n-channel JFET: channel carriers are electrons</div><div class="formula">p-channel JFET: channel carriers are holes</div><div class="formula">Always reverse-biased gate-source junction - وصلة البوابة عكسية</div>
+<div class="box good"><b>طريقة سهلة:</b> في n-channel، VGS يكون صفر أو سالب. لو gate أصبح موجباً جداً ستصبح junction forward وهذا ليس تشغيل JFET العادي.</div>
+<button class="btn" data-done="w7_2" onclick="markDone('w7_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) JFET Operation Regions - مناطق التشغيل</h3><div class="body">
+<p>عند VGS=0 وVDS صغير، يزداد ID تقريباً خطياً مع VDS؛ هذه ohmic region وتستخدم كvoltage controlled resistor.</p>
+<p>مع زيادة VDS، تزيد reverse bias بين gate وdrain، فتتسع depletion region قرب drain وتضيق القناة. عند نقطة معينة يحدث pinch-off. بعد pinch-off، يصبح ID تقريباً ثابتاً رغم زيادة VDS؛ هذه constant current region وتستخدم في amplifiers. إذا جعلنا VGS سالباً كفاية، تنغلق القناة ويحدث cutoff.</p>
+<div class="formula">Ohmic region - منطقة أومية: ID proportional to VDS</div><div class="formula">Pinch-off voltage - جهد الاختناق: VP</div><div class="formula">IDSS - تيار القناة عند VGS=0 بعد pinch-off</div><div class="formula">Cutoff - القطع: VGS = VGS(off), ID≈0</div>
+<div class="box good"><b>طريقة سهلة:</b> التحكم الحقيقي في ID يتم غالباً بتغيير VGS وليس VDS في constant-current region.</div>
+<button class="btn" data-done="w7_3" onclick="markDone('w7_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Transfer Curve and Shockley Equation - منحنى النقل</h3><div class="body">
+<p>Transfer characteristic يربط ID بVGS عند التشغيل في constant current region. عندما VGS=0 يكون ID=IDSS. عندما VGS=VGS(off) يكون ID≈0.</p>
+<p>لـ n-channel JFET يكون VGS(off) قيمة سالبة. كلما جعلت VGS أكثر سالبية، تضيق القناة ويقل ID.</p>
+<div class="formula">Shockley equation - معادلة شوكلي: ID = IDSS(1 - VGS/VGS(off))²</div><div class="formula">At VGS=0 - عند صفر: ID = IDSS</div><div class="formula">At VGS=VGS(off) - عند القطع: ID = 0</div>
+<div class="box good"><b>طريقة سهلة:</b> انتبه للإشارات: في n-channel، VGS(off) سالب. عوض بالإشارة كما هي ولا تحولها لموجب إلا لو فاهم.</div>
+<button class="btn" data-done="w7_4" onclick="markDone('w7_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>n-channel JFET: IDSS=12mA, VGS(off)=-6V, VGS=-3V. احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">ID=12mA(1-(-3/-6))²=12(1-0.5)²=3mA.</div></div>
+<div class="q"><b>ما تطبيق constant current region؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Amplifier لأن ID يثبت تقريباً بالنسبة لـVDS ويتحكم فيه VGS.</div></div>
+</div></div></section>
+<section class="week" id="w8"><h2>Week 8 - Logic Gates, Boolean Algebra, Adders</h2><p class="subtitle">Basic gates, universal gates, SOP/POS, NAND/NOR, 4-bit design, half/full adder</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Truth tables للبوابات الأساسية</span><span class="tag">NAND و NOR universal</span><span class="tag">Boolean identities + De Morgan</span><span class="tag">SOP/POS من truth table</span><span class="tag">Half adder and full adder equations</span>
+</div></div>
+<div class="lecture"><h3>1) Digital Basics and Logic Gates - أساسيات الديجيتال</h3><div class="body">
+<p>Digital electronics تتعامل مع مستويات منطقية discrete: 0 و1. عادة 0 يمثل LOW و1 يمثل HIGH. Logic gate يأخذ inputs ثنائية ويعطي output ثنائي حسب operation.</p>
+<p>AND يعطي 1 فقط إذا كل inputs =1. OR يعطي 1 إذا أي input =1. NOT يعكس القيمة. NAND هو NOT AND، وNOR هو NOT OR. XOR يعطي 1 إذا inputs مختلفة. XNOR يعطي 1 إذا inputs متساوية.</p>
+<div class="formula">AND - و: Y=A·B</div><div class="formula">OR - أو: Y=A+B</div><div class="formula">NOT - عكس: Y=A'</div><div class="formula">XOR - اختلاف: Y=A⊕B=A'B+AB'</div><div class="formula">XNOR - تساوي: Y=(A⊕B)'=AB+A'B'</div>
+<div class="box good"><b>طريقة سهلة:</b> XOR = different. XNOR = same.</div>
+<button class="btn" data-done="w8_1" onclick="markDone('w8_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Boolean Algebra and De Morgan - الجبر البولياني</h3><div class="body">
+<p>Boolean algebra هي قواعد تبسيط expressions المنطقية. العمليات الأساسية: AND بالضرب، OR بالجمع، NOT بالشرطة.</p>
+<p>De Morgan مهم جداً عند تحويل gates أو التبسيط: نفي حاصل الضرب يساوي مجموع النفي، ونفي المجموع يساوي حاصل ضرب النفي.</p>
+<div class="formula">Identity - الهوية: A+0=A, A·1=A</div><div class="formula">Null - الصفر/الواحد المسيطر: A+1=1, A·0=0</div><div class="formula">Idempotent - التكرار: A+A=A, A·A=A</div><div class="formula">Complement - المكمل: A+A'=1, A·A'=0</div><div class="formula">De Morgan: (AB)'=A'+B'</div><div class="formula">De Morgan: (A+B)'=A'B'</div>
+<div class="box good"><b>طريقة سهلة:</b> عند وجود شرطة فوق قوس: اكسر القوس، غير العملية AND&lt;-&gt;OR، واعكس كل متغير.</div>
+<button class="btn" data-done="w8_2" onclick="markDone('w8_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) SOP and POS - تمثيل الدوال</h3><div class="body">
+<p>SOP يعني Sum of Products: نجمع حدود AND. نستخدمه غالباً من الصفوف التي فيها output=1 في truth table. كل صف output=1 يعطي minterm.</p>
+<p>POS يعني Product of Sums: نضرب حدود OR. نستخدمه غالباً من الصفوف التي فيها output=0 في truth table. كل صف output=0 يعطي maxterm.</p>
+<div class="formula">SOP - مجموع حدود الضرب: F = m1 + m2 + ...</div><div class="formula">POS - حاصل ضرب المجاميع: F = M1 · M2 · ...</div><div class="formula">Minterm rule - قاعدة minterm: 0 -&gt; complemented, 1 -&gt; uncomplemented</div><div class="formula">Maxterm rule - قاعدة maxterm: 0 -&gt; uncomplemented, 1 -&gt; complemented</div>
+<div class="box good"><b>طريقة سهلة:</b> SOP من الones. POS من الzeros.</div>
+<button class="btn" data-done="w8_3" onclick="markDone('w8_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) NAND and NOR Universal Gates - البوابات العامة</h3><div class="body">
+<p>NAND وNOR اسمهم universal لأننا نستطيع تنفيذ أي circuit باستخدام NAND فقط أو NOR فقط. لتنفيذ NOT باستخدام NAND، اربط المدخلين معاً: A NAND A = A'.</p>
+<p>باستخدام De Morgan نستطيع تحويل AND/OR إلى NAND أو NOR. في الامتحان، لو طلب design using NAND فقط، حول التعبير إلى شكل يناسب NAND-NAND غالباً من SOP. ولو NOR فقط، استخدم POS غالباً.</p>
+<div class="formula">NOT by NAND - عكس بناند: A' = A NAND A</div><div class="formula">AND by NAND - AND بناند: AB = (A NAND B) NAND (A NAND B)</div><div class="formula">OR by NAND: A+B = A' NAND B'</div><div class="formula">NOT by NOR - عكس بنور: A' = A NOR A</div><div class="formula">OR by NOR: A+B = (A NOR B) NOR (A NOR B)</div><div class="formula">AND by NOR: AB = A' NOR B'</div>
+<div class="box good"><b>طريقة سهلة:</b> SOP أسهل مع NAND-NAND. POS أسهل مع NOR-NOR.</div>
+<button class="btn" data-done="w8_4" onclick="markDone('w8_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>5) Half Adder and Full Adder - الجامع النصفي والكامل</h3><div class="body">
+<p>Half adder يجمع bitين A وB ويخرج Sum وCarry. Sum يكون 1 عندما A وB مختلفين، لذلك Sum=XOR. Carry يكون 1 فقط عندما A وB الاثنين 1، لذلك Carry=AND.</p>
+<p>Full adder يجمع A وB وCin. يمكن بناؤه من two half adders وOR للcarry. Sum = A⊕B⊕Cin. Carry = AB + Cin(A⊕B).</p>
+<div class="formula">Half adder sum - مجموع نصف جامع: S=A⊕B</div><div class="formula">Half adder carry - حمل نصف جامع: C=A B</div><div class="formula">Full adder sum - مجموع جامع كامل: S=A⊕B⊕Cin</div><div class="formula">Full adder carry - حمل جامع كامل: Cout=AB+Cin(A⊕B)=AB+ACin+BCin</div>
+<div class="box good"><b>طريقة سهلة:</b> في addition: Sum = XOR pattern، Carry = majority of inputs في full adder.</div>
+<button class="btn" data-done="w8_5" onclick="markDone('w8_5')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>اكتب truth table لـ XOR.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">00-&gt;0, 01-&gt;1, 10-&gt;1, 11-&gt;0.</div></div>
+<div class="q"><b>Full adder inputs A=1, B=1, Cin=0. ما S وCout؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">1+1+0=2 binary = 10، إذن S=0 وCout=1.</div></div>
+</div></div></section>
+<section class="week" id="w9"><h2>Week 9 - Combinational Circuits, Subtractors, Decoder</h2><p class="subtitle">Combinational circuits, half/full subtractor, design using half subtractor, decoders, K-map method</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Combinational circuit output depends only on current inputs</span><span class="tag">Half subtractor: Diff=A⊕B, Borrow=A'B</span><span class="tag">Full subtractor equations</span><span class="tag">Decoder n-to-2^n</span><span class="tag">K-map simplification</span>
+</div></div>
+<div class="lecture"><h3>1) Combinational Circuits - الدوائر التوافقية</h3><div class="body">
+<p>Combinational circuit هي دائرة خرجها يعتمد فقط على القيم الحالية للمدخلات، ولا يوجد memory. أمثلة: adders, subtractors, decoders, encoders, multiplexers, demultiplexers, comparators.</p>
+<p>طريقة التصميم العامة: افهم المسألة، حدد inputs/outputs، اكتب truth table، استخرج SOP أو POS، بسط expression، ثم ارسم gates.</p>
+<div class="formula">General design steps - خطوات التصميم: Problem -&gt; Inputs/Outputs -&gt; Truth table -&gt; Boolean expression -&gt; Simplification -&gt; Circuit</div>
+<div class="box good"><b>طريقة سهلة:</b> أي design digital ابدأ بtruth table. الجدول هو نصف الحل.</div>
+<button class="btn" data-done="w9_1" onclick="markDone('w9_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Half Subtractor - الطارح النصفي</h3><div class="body">
+<p>Half subtractor يطرح bit واحد B من bit واحد A. له خرجان: Difference وBorrow. Difference يكون مثل XOR لأن الفرق 1 عندما A وB مختلفان. Borrow يحدث فقط عندما A=0 وB=1 لأننا نحتاج نستلف.</p>
+<p>إذن Borrow = A'B. هذه من أهم المعادلات لأنها مش موجودة في بعض أجزاء الكتاب حسب كلامك.</p>
+<div class="formula">Half subtractor difference - الفرق: D = A⊕B</div><div class="formula">Half subtractor borrow - الاستلاف: Bout = A'B</div>
+<div class="box good"><b>طريقة سهلة:</b> Borrow في half subtractor يظهر في حالة واحدة فقط: 0 - 1.</div>
+<button class="btn" data-done="w9_2" onclick="markDone('w9_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) Full Subtractor - الطارح الكامل</h3><div class="body">
+<p>Full subtractor يطرح B وBorrow-in من A. المدخلات: A, B, Bin. المخرجات: Difference, Bout.</p>
+<p>Difference = A⊕B⊕Bin. Borrow out يكون 1 عندما لا يكفي A لطرح B وBin. صيغة شائعة: Bout = A'B + A'Bin + B Bin. ويمكن كتابتها Bout = A'(B+Bin)+B Bin.</p>
+<div class="formula">Full subtractor difference - فرق الطارح الكامل: D=A⊕B⊕Bin</div><div class="formula">Full subtractor borrow - الاستلاف: Bout=A'B + A'Bin + B Bin</div><div class="formula">Alternative - صيغة بديلة: Bout=A'(B+Bin)+B Bin</div>
+<div class="box good"><b>طريقة سهلة:</b> Difference في full subtractor مثل full adder sum: XOR للثلاثة. Borrow له حالات عندما A صغير بالنسبة للمطلوب طرحه.</div>
+<button class="btn" data-done="w9_3" onclick="markDone('w9_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Full Subtractor using Half Subtractors - بناء الطارح الكامل</h3><div class="body">
+<p>يمكن بناء full subtractor من two half subtractors وOR gate. الأول يطرح B من A فينتج D1=A⊕B وB1=A'B. الثاني يطرح Bin من D1 فينتج D=D1⊕Bin وB2=D1'Bin.</p>
+<p>Borrow النهائي يساوي B1 OR B2. هذا التصميم مهم لأنه يربط بين بلوكات صغيرة لبناء circuit أكبر.</p>
+<div class="formula">First HS: D1=A⊕B, B1=A'B</div><div class="formula">Second HS: D=D1⊕Bin, B2=D1'Bin</div><div class="formula">Final borrow: Bout=B1+B2</div>
+<div class="box good"><b>طريقة سهلة:</b> ارسم two HS وراء بعض: الأول A,B والثاني D1,Bin، ثم OR للborrow.</div>
+<button class="btn" data-done="w9_4" onclick="markDone('w9_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>5) Decoder and K-map - الديكودر وكارنو</h3><div class="body">
+<p>Decoder يحول n inputs إلى 2^n outputs. كل output يمثل minterm واحد. مثلاً 2-to-4 decoder له inputs A,B وأربعة outputs: Y0=A'B', Y1=A'B, Y2=AB', Y3=AB.</p>
+<p>Karnaugh Map أو K-map طريقة رسومية لتبسيط Boolean functions. نضع ones في الخانات حسب truth table، ثم نعمل groups بأحجام powers of 2: 1,2,4,8. كلما كبرت المجموعة قل عدد المتغيرات في الحد.</p>
+<div class="formula">Decoder outputs - خرج 2x4: Y0=A'B', Y1=A'B, Y2=AB', Y3=AB</div><div class="formula">K-map groups - مجموعات كارنو: 1, 2, 4, 8, ...</div><div class="formula">Rule - قاعدة: المتغير الذي يتغير داخل group يتم حذفه</div>
+<div class="box good"><b>طريقة سهلة:</b> في K-map: اجمع أكبر groups ممكنة، واسمح باللف حول الأطراف لأن الخريطة Gray code.</div>
+<button class="btn" data-done="w9_5" onclick="markDone('w9_5')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>Half subtractor A=0, B=1. احسب Diff وBorrow.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Diff=1 لأن 0⊕1=1. Borrow=1 لأن A'B=1×1=1.</div></div>
+<div class="q"><b>2-to-4 decoder input A=1,B=0. أي output active؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Y2=AB'=1، إذا active-high decoder.</div></div>
+</div></div></section>
+<section class="week" id="w10"><h2>Week 10 - Flip-Flops and Registers</h2><p class="subtitle">Sequential circuits, latches, flip-flops, SR/D/JK/T, registers</p>
+<div class="box exam"><b>الحاجات المتوقعة من المحاضرة:</b><div>
+<span class="tag">Sequential circuits have memory</span><span class="tag">Latch level-triggered, flip-flop edge-triggered</span><span class="tag">SR invalid state</span><span class="tag">D flip-flop stores D</span><span class="tag">JK removes invalid state, T toggles</span><span class="tag">Registers use flip-flops to store multiple bits</span>
+</div></div>
+<div class="lecture"><h3>1) Sequential Circuits - الدوائر التتابعية</h3><div class="body">
+<p>Sequential circuit خرجها يعتمد على current inputs وعلى previous state. لذلك تحتوي memory. الفرق الأساسي بينها وبين combinational circuits هو وجود feedback أو storage element.</p>
+<p>أمثلة sequential: latches, flip-flops, counters, registers, memories. Clock يستخدم لتنظيم لحظة تغيير state.</p>
+<div class="formula">Combinational - توافقي: Output = f(current inputs)</div><div class="formula">Sequential - تتابعي: Output = f(current inputs, previous state)</div><div class="formula">State - الحالة: stored information</div>
+<div class="box good"><b>طريقة سهلة:</b> لو في memory أو clock، غالباً sequential.</div>
+<button class="btn" data-done="w10_1" onclick="markDone('w10_1')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>2) Latch vs Flip-Flop - الفرق بين latch و FF</h3><div class="body">
+<p>Latch غالباً level-triggered: يتغير طالما enable/clock في level معين. Flip-flop edge-triggered: يتغير فقط عند edge الصاعد أو الهابط للclock.</p>
+<p>في timing diagrams، ركز على edge المطلوب. لو positive edge-triggered، لا تنظر إلا للحظات rising edge.</p>
+<div class="formula">Positive edge - الحافة الصاعدة: low -&gt; high</div><div class="formula">Negative edge - الحافة الهابطة: high -&gt; low</div><div class="formula">Characteristic notation - الحالة التالية: Q(n+1)</div>
+<div class="box good"><b>طريقة سهلة:</b> في رسم timing، ضع دوائر صغيرة على edges ثم اقرأ input عندها فقط.</div>
+<button class="btn" data-done="w10_2" onclick="markDone('w10_2')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>3) SR, D, JK, T Flip-Flops - الأنواع</h3><div class="body">
+<p>SR flip-flop له S=set وR=reset. إذا S=1,R=0 يصبح Q=1. إذا S=0,R=1 يصبح Q=0. إذا S=0,R=0 يحتفظ بالحالة. في NOR SR latch، S=R=1 invalid.</p>
+<p>D flip-flop يحل مشكلة invalid بإدخال واحد: Q(next)=D عند clock edge. JK flip-flop يشبه SR لكن J=K=1 يؤدي إلى toggle بدلاً من invalid. T flip-flop إذا T=1 يعمل toggle، وإذا T=0 يحفظ الحالة.</p>
+<div class="formula">SR: S=1,R=0 -&gt; Set; S=0,R=1 -&gt; Reset; S=0,R=0 -&gt; Hold</div><div class="formula">D flip-flop - فليب فلوب D: Q(n+1)=D</div><div class="formula">JK: J=K=1 -&gt; Toggle</div><div class="formula">T flip-flop - فليب فلوب T: Q(n+1)=Q⊕T</div>
+<div class="box good"><b>طريقة سهلة:</b> D = Data/store. T = Toggle. JK = SR مطور بدون invalid.</div>
+<button class="btn" data-done="w10_3" onclick="markDone('w10_3')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>4) Registers - المسجلات</h3><div class="body">
+<p>Register هو مجموعة flip-flops لتخزين عدة bits. لتخزين n bits نحتاج n flip-flops. كل flip-flop يخزن bit واحدة.</p>
+<p>أنواع registers حسب طريقة الدخول والخروج: SISO serial in serial out، SIPO serial in parallel out، PISO parallel in serial out، PIPO parallel in parallel out. Parallel أسرع في القراءة/الكتابة لكنه يحتاج خطوط أكثر. Serial يحتاج خطوط أقل لكنه أبطأ.</p>
+<div class="formula">Number of flip-flops - عدد الفليب فلوب: n bits -&gt; n FFs</div><div class="formula">SISO: Serial In Serial Out</div><div class="formula">SIPO: Serial In Parallel Out</div><div class="formula">PISO: Parallel In Serial Out</div><div class="formula">PIPO: Parallel In Parallel Out</div>
+<div class="box good"><b>طريقة سهلة:</b> احفظ الاسم من اتجاه البيانات: Serial يعني bit وراء bit، Parallel يعني كل bits معاً.</div>
+<button class="btn" data-done="w10_4" onclick="markDone('w10_4')">علّم المحاضرة دي خلصانة</button>
+</div></div>
+<div class="lecture"><h3>أمثلة محلولة على المحاضرة</h3><div class="body">
+<div class="q"><b>D flip-flop positive edge: D=1 عند rising edge. ما Q بعد edge؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Q يصبح 1.</div></div>
+<div class="q"><b>Register 8-bit يحتاج كام flip-flop؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">8 flip-flops، لأن كل FF يخزن bit واحدة.</div></div>
+</div></div></section>
+<section class="week" id="formulas"><h2>Formula Sheet - القوانين بالعربي والإنجليزي</h2><p class="subtitle">الجدول ده مش للحفظ الأعمى: فيه اسم القانون، معناه، يستخدم إمتى، وملاحظة امتحانية.</p><table class="tbl"><tr><th>English</th><th>العربي</th><th>Equation</th><th>Topic</th><th>ملاحظة</th></tr>
+<tr><td class="ltr">Conductivity</td><td>التوصيلية</td><td class="ltr">σ = q(nμn + pμp)</td><td>Semiconductors</td><td>تزيد بزيادة carriers/mobility.</td></tr>
+<tr><td class="ltr">Mass action law</td><td>قانون الفعل الكتلي</td><td class="ltr">np = ni²</td><td>Intrinsic/Extrinsic</td><td>يستخدم لحساب minority carriers.</td></tr>
+<tr><td class="ltr">n-type minority holes</td><td>ثقوب الأقلية في n-type</td><td class="ltr">p = ni² / ND</td><td>Doping</td><td>عند n≈ND.</td></tr>
+<tr><td class="ltr">p-type minority electrons</td><td>إلكترونات الأقلية في p-type</td><td class="ltr">n = ni² / NA</td><td>Doping</td><td>عند p≈NA.</td></tr>
+<tr><td class="ltr">Barrier potential</td><td>جهد الحاجز</td><td class="ltr">VB = VT ln(NA ND / ni²)</td><td>PN junction</td><td>VT≈0.025V at 300K.</td></tr>
+<tr><td class="ltr">Diode current with resistor</td><td>تيار دايود مع مقاومة</td><td class="ltr">ID = (VS - VD)/R</td><td>Diode DC</td><td>VD=0 ideal أو 0.7V Si.</td></tr>
+<tr><td class="ltr">Zener current</td><td>تيار زينر</td><td class="ltr">IZ = IS - IL</td><td>Zener regulator</td><td>لازم IZ بين min/max.</td></tr>
+<tr><td class="ltr">BJT beta</td><td>معامل بيتا</td><td class="ltr">β = IC/IB</td><td>BJT</td><td>IC=βIB في active.</td></tr>
+<tr><td class="ltr">BJT alpha</td><td>معامل ألفا</td><td class="ltr">α = IC/IE</td><td>BJT</td><td>α قريب من 1.</td></tr>
+<tr><td class="ltr">Emitter current</td><td>تيار الباعث</td><td class="ltr">IE = IC + IB</td><td>BJT</td><td>KCL عند transistor.</td></tr>
+<tr><td class="ltr">BJT base loop</td><td>حلقة القاعدة</td><td class="ltr">IB = (VBB - VBE)/RB</td><td>BJT bias</td><td>VBE≈0.7V للسيليكون.</td></tr>
+<tr><td class="ltr">BJT collector loop</td><td>حلقة المجمع</td><td class="ltr">VCE = VCC - IC RC</td><td>BJT load line</td><td>تحدد Q-point.</td></tr>
+<tr><td class="ltr">Small signal re</td><td>مقاومة باعث صغيرة</td><td class="ltr">re ≈ 25mV/IE</td><td>Small signal</td><td>IE بالأمبير.</td></tr>
+<tr><td class="ltr">Common emitter gain</td><td>كسب مشترك الباعث</td><td class="ltr">Av ≈ -RC/re</td><td>Amplifier</td><td>السالب يعني 180° phase shift.</td></tr>
+<tr><td class="ltr">Thevenin divider</td><td>ثيفنن لمقسم الجهد</td><td class="ltr">Vth=VCC R2/(R1+R2), Rth=R1||R2</td><td>Bias network</td><td>يبسط دائرة القاعدة.</td></tr>
+<tr><td class="ltr">JFET Shockley</td><td>معادلة شوكلي</td><td class="ltr">ID = IDSS(1 - VGS/VGS(off))²</td><td>JFET</td><td>انتبه لإشارة VGS(off).</td></tr>
+<tr><td class="ltr">Inverting op-amp</td><td>أوب أمب عاكس</td><td class="ltr">Av = -Rf/Rin</td><td>Op-Amp</td><td>الخرج معكوس.</td></tr>
+<tr><td class="ltr">Non-inverting op-amp</td><td>أوب أمب غير عاكس</td><td class="ltr">Av = 1 + Rf/R1</td><td>Op-Amp</td><td>الكسب موجب.</td></tr>
+<tr><td class="ltr">Summing op-amp</td><td>جامع عاكس</td><td class="ltr">vo = -Rf(v1/R1 + v2/R2 + ...)</td><td>Op-Amp</td><td>يجمع الإشارات.</td></tr>
+<tr><td class="ltr">Differential op-amp</td><td>مكبر فرق</td><td class="ltr">vo = (R2/R1)(v2-v1)</td><td>Op-Amp</td><td>عند matching ratios.</td></tr>
+<tr><td class="ltr">Integrator</td><td>مكامل</td><td class="ltr">vo = -(1/RC) ∫vi dt</td><td>Op-Amp</td><td>feedback capacitor.</td></tr>
+<tr><td class="ltr">XOR</td><td>بوابة اختلاف</td><td class="ltr">A⊕B = A'B + AB'</td><td>Logic</td><td>1 عندما المدخلان مختلفان.</td></tr>
+<tr><td class="ltr">Half adder</td><td>نصف جامع</td><td class="ltr">S=A⊕B, C=AB</td><td>Digital</td><td>يجمع bitين.</td></tr>
+<tr><td class="ltr">Full adder</td><td>جامع كامل</td><td class="ltr">S=A⊕B⊕Cin, Cout=AB+Cin(A⊕B)</td><td>Digital</td><td>يجمع 3 bits.</td></tr>
+<tr><td class="ltr">Half subtractor</td><td>نصف طارح</td><td class="ltr">D=A⊕B, B=A'B</td><td>Digital</td><td>Borrow عند 0-1.</td></tr>
+<tr><td class="ltr">Full subtractor</td><td>طارح كامل</td><td class="ltr">D=A⊕B⊕Bin, Bout=A'B+A'Bin+BBin</td><td>Digital</td><td>لطرح ثلاث مدخلات.</td></tr>
+<tr><td class="ltr">D flip-flop</td><td>فليب فلوب D</td><td class="ltr">Q(n+1)=D</td><td>Sequential</td><td>يخزن D عند edge.</td></tr>
+<tr><td class="ltr">T flip-flop</td><td>فليب فلوب T</td><td class="ltr">Q(n+1)=Q⊕T</td><td>Sequential</td><td>T=1 toggle.</td></tr>
+</table></section>
+<section class="week" id="quizzes"><h2>الكويزات - كل كويز بيختبر إيه؟</h2><p class="subtitle">استخدم الكويز بعد كل محاضرة. لو جاوبت أقل من 70% ارجع للشرح بتاع نفس الجزء.</p>
+<div class="lecture"><h3>Quiz 1 - Semiconductors</h3><div class="body"><div class="box exam"><b>يختبر: intrinsic/extrinsic, carriers, mass-action</b></div>
+<div class="q"><b>في intrinsic semiconductor، ما علاقة n وp؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">n=p=ni.</div></div>
+<div class="q"><b>Donor impurity ينتج أي نوع؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">n-type لأن donor يعطي electron.</div></div>
+<div class="q"><b>لو ND=10^15 وni=10^10، احسب p.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">p=ni²/ND=10^20/10^15=10^5 cm^-3.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 2 - Diodes</h3><div class="body"><div class="box exam"><b>يختبر: biasing, depletion, current calculation</b></div>
+<div class="q"><b>ما تأثير forward bias على depletion region؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">يضيقها ويقلل barrier.</div></div>
+<div class="q"><b>Si diode مع VS=12V وR=3kΩ، احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">ID=(12-0.7)/3000=3.77mA.</div></div>
+<div class="q"><b>في reverse bias العادي، لماذا التيار صغير؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">لأن majority carriers تبتعد عن junction ولا يمر إلا minority current صغير.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 3 - BJT</h3><div class="body"><div class="box exam"><b>يختبر: structure, modes, current relations</b></div>
+<div class="q"><b>ما معنى BEJ forward وBCJ reverse؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">Active mode ويستخدم amplifier.</div></div>
+<div class="q"><b>β=80 وIB=50µA. احسب IC.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">IC=80×50µA=4mA.</div></div>
+<div class="q"><b>لماذا base رقيقة وخفيفة doping؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">حتى لا يحدث recombination كبير، وتمر معظم carriers إلى collector.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 4 - Small Signal/Thevenin</h3><div class="body"><div class="box exam"><b>يختبر: AC equivalent, re, Thevenin</b></div>
+<div class="q"><b>في AC equivalent، ماذا يحدث لمصدر VCC؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">يصبح AC ground.</div></div>
+<div class="q"><b>IE=1mA. احسب re.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">re≈25mV/1mA=25Ω.</div></div>
+<div class="q"><b>ما Rth لمقسم R1 وR2 بعد إلغاء VCC؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">Rth=R1||R2.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 5 - Op-Amp</h3><div class="body"><div class="box exam"><b>يختبر: ideal rules and standard circuits</b></div>
+<div class="q"><b>ما قاعدتا ideal op-amp مع negative feedback؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">i+=i-=0 و v+=v-.</div></div>
+<div class="q"><b>Inverting: Rf=20k وRin=5k، gain؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">Av=-4.</div></div>
+<div class="q"><b>Voltage follower gain؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">Av=1 وvo=vi.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 6 - JFET</h3><div class="body"><div class="box exam"><b>يختبر: regions, Shockley, terms</b></div>
+<div class="q"><b>لماذا FET يسمى voltage-controlled؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">لأن VGS يتحكم في ID.</div></div>
+<div class="q"><b>IDSS=8mA, VGS(off)=-4V, VGS=-2V. احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">ID=8(1-0.5)^2=2mA.</div></div>
+<div class="q"><b>ما region المستخدمة في amplifier؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">constant current region.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 7 - Logic Gates</h3><div class="body"><div class="box exam"><b>يختبر: truth tables and Boolean</b></div>
+<div class="q"><b>XOR يعطي 1 إمتى؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">عندما المدخلان مختلفان.</div></div>
+<div class="q"><b>اكتب De Morgan لـ(A+B)'.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">(A+B)'=A'B'.</div></div>
+<div class="q"><b>لماذا NAND universal؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">يمكن بناء NOT وAND وOR منه، وبالتالي أي دالة.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 8 - Adders/Subtractors</h3><div class="body"><div class="box exam"><b>يختبر: HA/FA/HS/FS equations</b></div>
+<div class="q"><b>Half adder equations؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">S=A⊕B, C=AB.</div></div>
+<div class="q"><b>Half subtractor equations؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">D=A⊕B, Borrow=A'B.</div></div>
+<div class="q"><b>Full subtractor Difference؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">D=A⊕B⊕Bin.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 9 - Decoder/K-map</h3><div class="body"><div class="box exam"><b>يختبر: decoder and simplification</b></div>
+<div class="q"><b>2-to-4 decoder له كام output؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">4 outputs.</div></div>
+<div class="q"><b>في K-map، المجموعة حجمها لازم يكون؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">power of 2: 1,2,4,8...</div></div>
+<div class="q"><b>المتغير الذي يتغير داخل group ماذا يحدث له؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">يتم حذفه من الحد المبسط.</div></div>
+</div></div>
+<div class="lecture"><h3>Quiz 10 - Flip-Flops/Register</h3><div class="body"><div class="box exam"><b>يختبر: sequential memory</b></div>
+<div class="q"><b>D flip-flop يعمل إيه؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">يخزن قيمة D عند clock edge.</div></div>
+<div class="q"><b>JK عندما J=K=1؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">Toggle.</div></div>
+<div class="q"><b>Register 4-bit يحتاج كام FF؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الإجابة</button><div class="answer">4 flip-flops.</div></div>
+</div></div>
+</section>
+<section class="week" id="practice"><h2>أسئلة تدريبية تحلها قبل الامتحان</h2><p class="subtitle">حاول تحل الأول لوحدك، وبعدها افتح الحل. الأسئلة دي مختارة لتغطي طرق الحل الأساسية.</p>
+<div class="q"><span class="tag">Diode practice</span><br><b>VS=9V, R=1.5kΩ, Si diode forward. احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">ID=(9-0.7)/1.5k=5.53mA.</div></div>
+<div class="q"><span class="tag">Zener practice</span><br><b>VS=15V, R=1kΩ, VZ=5V, RL=2.5kΩ. احسب IS, IL, IZ.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">IS=(15-5)/1k=10mA. IL=5/2.5k=2mA. IZ=8mA.</div></div>
+<div class="q"><span class="tag">BJT practice</span><br><b>VBB=5V, RB=100kΩ, β=100. احسب IB وIC active.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">IB=(5-0.7)/100k=43µA. IC=4.3mA.</div></div>
+<div class="q"><span class="tag">JFET practice</span><br><b>IDSS=10mA, VGS(off)=-5V, VGS=-1V. احسب ID.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">ID=10(1-0.2)^2=6.4mA.</div></div>
+<div class="q"><span class="tag">Op-amp practice</span><br><b>Summing amplifier: Rf=10k, R1=10k, R2=20k, v1=1V, v2=2V. احسب vo.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">vo=-10k(1/10k + 2/20k)=-2V.</div></div>
+<div class="q"><span class="tag">Logic practice</span><br><b>استخرج SOP لدالة F=1 عند minterms 1,2,3 لمتغيرين A,B.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">01 -&gt; A'B, 10 -&gt; AB', 11 -&gt; AB. F=A'B+AB'+AB. تبسيطها A+B.</div></div>
+<div class="q"><span class="tag">Full subtractor practice</span><br><b>A=0,B=1,Bin=1. احسب D وBout.</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">0-1-1 يحتاج borrow. D=0⊕1⊕1=0. Bout=1.</div></div>
+<div class="q"><span class="tag">Flip-flop practice</span><br><b>T-FF: Q=0 وT=1 عند edge. ما Q next؟</b><br><button class="btn" onclick="toggleAnswer(this)">اظهر الحل</button><div class="answer">Toggle -&gt; Qnext=1.</div></div>
+</section>
+<section class="week" id="videos"><h2>روابط الفيديوهات مرتبة</h2><p class="subtitle">كل فيديوهات المنهج اللي بعتها، مرتبة للاستخدام من داخل الموقع.</p><div class="grid">
+<div class="card"><h4>Week 1 - Semiconductors</h4><p><a href="https://youtu.be/6KplC-2r_jM" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 1 - Intrinsic Semiconductors</h4><p><a href="https://youtu.be/Z3map95-mB8" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 1 - Extrinsic Semiconductors</h4><p><a href="https://youtu.be/mvVAiZnHSug" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 2/3 - Diodes + Applications</h4><p><a href="https://youtu.be/A0SfCWVAb70" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 3 - BJT intro</h4><p><a href="https://youtu.be/4mow_pEe19Q" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 3 - NPN Modes</h4><p><a href="https://youtu.be/PAyMZGgmVnE" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 4 - BJT simplified</h4><p><a href="https://youtu.be/x6HEFInSRlk" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 4 - BJT active mode</h4><p><a href="https://youtu.be/gBKjmY-6hgA" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 4 - Examples</h4><p><a href="https://youtu.be/kRX-NaOmmeI" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 5 - Small Signal Arabic</h4><p><a href="https://youtu.be/7F7mhfIrDRo" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 5 - Small Signal English</h4><p><a href="https://youtu.be/NESchIntkR8" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 5 - AC Circuit</h4><p><a href="https://youtu.be/0BRjXG6B3-w" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 5 - Thevenin EN</h4><p><a href="https://youtu.be/zTDgziJC-q8" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 5 - Thevenin AR</h4><p><a href="https://youtu.be/Aqv5T0-lBOE" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - BJT Modes</h4><p><a href="https://youtu.be/UzAQgtAg7ds" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Q-Point &amp; Configurations</h4><p><a href="https://youtu.be/0pO4UTzQb5s" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Multistage Amplifier</h4><p><a href="https://youtu.be/aFHGAoC3ZXg" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Op-Amp Intro</h4><p><a href="https://youtu.be/FWZy89ah-Ko" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Inverting Amplifier</h4><p><a href="https://youtu.be/DYsf1nvatA0" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Non-Inverting Amplifier</h4><p><a href="https://youtu.be/Bca87uH1B70" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Summing Amplifier</h4><p><a href="https://youtu.be/tdWoFt3GFO8" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Differential Amplifier</h4><p><a href="https://youtu.be/KQqdM_kFA3c" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 6 - Integrator</h4><p><a href="https://youtu.be/BkgaRt_RCCI" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 7 - FET Arabic</h4><p><a href="https://youtu.be/ut3PIY2yPcM?si=Xl2wDKYeCVG0J8Ev" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 7 - JFET Part 1</h4><p><a href="https://youtu.be/Uh8-xqDCufg?si=JZ8buzGHA33ADuvP" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 7 - JFET Part 2</h4><p><a href="https://youtu.be/IKehtprEKvc?si=lwH0AfnG-dS0O7_6" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - Logic gates</h4><p><a href="https://youtu.be/PJQBrW3u8o4?si=jB7Q8-B9C1kuYjXA" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - NAND universal</h4><p><a href="https://youtu.be/rmoS1Pt-49w?si=ueRGkQOtj5VO3jqZ" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - NOR universal part 1</h4><p><a href="https://youtu.be/F0qlHJwoZDQ?si=zeAiTu6WSazBgXCT" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - NOR universal part 2</h4><p><a href="https://youtu.be/5gWO0SR_bCA?si=flR4d6TZxpXsvmdF" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - Boolean algebra</h4><p><a href="https://youtu.be/jVDuNwAKvbg?si=eEYaloZL06cVRxZa" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - Design 4-bit part 1</h4><p><a href="https://youtu.be/EXZqa3B3lHc?si=JF9lJcuUZAA1g20g" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - Design 4-bit part 2</h4><p><a href="https://youtu.be/Ny-GHsScUew?si=AmQFcoQC1QwqUSLf" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 8 - Half adder &amp; Full adder</h4><p><a href="https://youtu.be/ONmSXiwmKgY?si=jeNHKEWk7aissxic" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 9 - Combinational circuit</h4><p><a href="https://youtu.be/obRDWbvsbvI?si=3728ZIYiafWG89V0" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 9 - Half subtractor</h4><p><a href="https://youtu.be/MdoWvcPvPVs?si=0JzbPnz71PCOdOgc" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 9 - Full subtractor</h4><p><a href="https://youtu.be/tVvB-3RflCY?si=AJ1CTz-ap69ye2S5" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 9 - Full subtractor using half subtractor</h4><p><a href="https://youtu.be/94rhYU7o-Sk?si=dhKTvYd7zEiYl2cf" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 9 - Decoder</h4><p><a href="https://youtu.be/4s4OSTX9x2I?si=lwQUyHrrZm1ZB03X" target="_blank">افتح الفيديو</a></p></div>
+<div class="card"><h4>Week 10 - Flip Flop</h4><p><a href="https://youtu.be/oRtIg5Bcdek?si=0c9OOvGZcB8mIQsA" target="_blank">افتح الفيديو</a></p></div>
+</div></section>
+<section class="week" id="materials"><h2>ملفات PDF الأصلية</h2><p class="subtitle">كل الملفات اللي رفعتها موجودة هنا جوه فولدر materials.</p><div class="grid">
+<div class="card"><h4>Part--1 (4).pdf</h4><p><a href="materials/Part--1 (4).pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>Part--2 (3).pdf</h4><p><a href="materials/Part--2 (3).pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>Part--3 (3).pdf</h4><p><a href="materials/Part--3 (3).pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>part--4 (2).pdf</h4><p><a href="materials/part--4 (2).pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>Part - 5 (1).pdf</h4><p><a href="materials/Part - 5 (1).pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>FULL_BOOK.ELECTRONICS.pdf</h4><p><a href="materials/FULL_BOOK.ELECTRONICS.pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>LogicGates.pdf</h4><p><a href="materials/LogicGates.pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>بورد المحاضره السابعه Electronics.pdf</h4><p><a href="materials/بورد المحاضره السابعه Electronics.pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>بورد المحاضرة الثامنه الالكترو.pdf</h4><p><a href="materials/بورد المحاضرة الثامنه الالكترو.pdf" target="_blank">فتح الملف</a></p></div>
+<div class="card"><h4>بورد المحاضرة التاسعه Electro .pdf</h4><p><a href="materials/بورد المحاضرة التاسعه Electro .pdf" target="_blank">فتح الملف</a></p></div>
+</div></section>
+<section class="week"><h2>Checklist قبل ما تدخل الامتحان</h2><ul class="checklist">
+<li>عارف الفرق بين intrinsic وextrinsic ومعاك np=ni².</li>
+<li>تقدر تحدد diode ON/OFF وتحسب current بمقاومة.</li>
+<li>حافظ BJT modes table: Active F/R, Saturation F/F, Cutoff R/R.</li>
+<li>تقدر تحسب IB, IC, IE وتتحقق من saturation.</li>
+<li>فاهم Q-point وload line.</li>
+<li>حافظ op-amp formulas وتعرف تطبق virtual short.</li>
+<li>تقدر تستخدم Shockley في JFET بإشارة VGS(off) صح.</li>
+<li>تقدر تعمل truth table وتطلع SOP/POS وتبسط بK-map.</li>
+<li>حافظ Half/Full adder وHalf/Full subtractor.</li>
+<li>فاهم flip-flop timing وregister types.</li>
+</ul></section><div class="footer">Made for Electronics Final - افتح index.html للمذاكرة أوفلاين</div>
+</main></div><script src="assets/app.js"></script>  <script src="assets/v7_smooth.js"></script>
+</body></html>

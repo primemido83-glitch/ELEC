@@ -1,0 +1,524 @@
+Electronics Final V3 - شرح كامل محاضرة بمحاضرة
+
+طريقة الاستخدام: اقرأ الشرح ثم حل الأمثلة ثم الكويز.
+
+================================================================================
+Week 1 - Semiconductors
+Semiconductors, Intrinsic Semiconductors, Extrinsic Semiconductors
+Expected:
+تعريف semiconductor ومكانه بين conductor/insulator; Si و Ge tetravalent: 4 valence electrons; Intrinsic: n = p = ni; n-type: electrons majority, p-type: holes majority; Mass action law: n p = ni^2
+
+1) Classification of Materials - تصنيف المواد
+المواد كهربياً تتقسم إلى ثلاث مجموعات. Conductors مثل النحاس والفضة والألومنيوم تسمح بمرور التيار بسهولة لأن لديها عدد كبير من الإلكترونات الحرة. Insulators مثل الزجاج والبلاستيك والخشب تمنع التيار تقريباً لأن الإلكترونات مرتبطة بقوة ولا توجد carriers حرة كافية. Semiconductors مثل Silicon و Germanium تقع في المنتصف، وتوصيلها يمكن التحكم فيه.
+أهمية semiconductor ليست في أنها توصل فقط، بل في أننا نستطيع تغيير توصيلها بالحرارة أو الضوء أو doping. هذه الخاصية هي التي تسمح بعمل diode و transistor و integrated circuits.
+Formulas:
+Conductivity - التوصيلية: σ
+Resistivity - المقاومية: ρ = 1/σ
+Current density - كثافة التيار: J = σE
+Easy method: لو المادة توصيلها يزيد بزيادة الحرارة غالباً semiconductor، لأن الحرارة تولد electron-hole pairs.
+
+2) Silicon and Germanium atoms - ذرات السيليكون والجرمانيوم
+Silicon عدده الذري 14 وتوزيعه الإلكتروني 2, 8, 4؛ Germanium عدده الذري 32 وتوزيعه 2, 8, 18, 4. آخر 4 إلكترونات اسمهم valence electrons.
+لأن كل ذرة عندها 4 valence electrons فهي tetravalent. في crystal، كل atom تشارك إلكتروناً مع أربع ذرات مجاورة لتكوين covalent bonds. المشاركة تجعل كل ذرة كأن حولها 8 إلكترونات في shell الخارجي فتكون مستقرة.
+Formulas:
+Silicon: Z = 14 -> 2, 8, 4
+Germanium: Z = 32 -> 2, 8, 18, 4
+Tetravalent - رباعي التكافؤ: 4 valence electrons
+Easy method: احفظ: Si/Ge = group IV = 4 valence electrons = covalent bonds.
+
+3) Energy Bands - نطاقات الطاقة
+في atom واحدة مستويات الطاقة discrete. في crystal، تقترب الذرات من بعضها فتتداخل مستويات الطاقة الخارجية وتصبح bands. أهم نطاقين هما valence band و conduction band.
+Valence band يحتوي electrons المرتبطة بالروابط. Conduction band يحتوي electrons الحرة التي تستطيع الحركة وتكوين current. المسافة بينهما تسمى forbidden energy gap أو band gap.
+Formulas:
+Band gap - فجوة الطاقة: EG = EC - EV
+Electron volt - إلكترون فولت: energy gained by electron through 1 volt
+Easy method: أي electron يريد أن يصبح حراً يجب أن يحصل على طاقة تكفي لعبور EG من valence إلى conduction band.
+
+4) Intrinsic Semiconductor - شبه موصل نقي
+Intrinsic يعني semiconductor نقي بدون impurities. عند 0K لا توجد طاقة حرارية كافية، لذلك يعمل كعازل تقريباً. عند room temperature تنكسر بعض covalent bonds وتتولد أزواج electron-hole pairs.
+كل electron ينتقل إلى conduction band يترك hole في valence band، لذلك في intrinsic semiconductor عدد electrons يساوي عدد holes.
+Formulas:
+Intrinsic carrier condition - شرط النقاء: n = p = ni
+Conductivity - التوصيلية: σ = q(n μn + p μp)
+For intrinsic - في الحالة النقية: σ = q ni(μn + μp)
+Easy method: لو السؤال قال intrinsic، أول جملة في الحل: n = p = ni.
+
+5) Extrinsic Semiconductor and Doping - التطعيم
+Doping هو إضافة impurity قليلة جداً إلى semiconductor لتغيير عدد carriers. لو أضفنا pentavalent atoms مثل Phosphorus يصبح لدينا n-type؛ أربعة إلكترونات تعمل bonds والخامس يبقى free electron.
+لو أضفنا trivalent atoms مثل Boron يصبح لدينا p-type؛ ثلاث إلكترونات تعمل bonds وتبقى vacancy اسمها hole. في n-type الإلكترونات majority والholes minority. في p-type الholes majority والإلكترونات minority.
+Formulas:
+n-type - نوع سالب: n ≈ ND, p = ni²/ND
+p-type - نوع موجب: p ≈ NA, n = ni²/NA
+Mass action law - قانون الفعل الكتلي: n p = ni²
+Easy method: Donor يعطي electron -> n-type. Acceptor يعمل hole -> p-type.
+Examples:
+Q: n-type Si عنده ND=10^16 cm^-3 و ni=1.5×10^10. احسب minority holes.
+A: n≈ND. إذن p=ni²/n=(1.5×10^10)²/10^16=2.25×10^4 cm^-3.
+Q: لماذا semiconductor مهم في electronics؟
+A: لأن خواصه الكهربائية قابلة للتحكم بالحرارة وdoping والجهد، فيمكن صنع diode وtransistor وIC.
+
+================================================================================
+Week 2 - Diodes: Structure and Operation
+PN junction, depletion region, forward/reverse bias, V-I characteristics
+Expected:
+p-side = Anode, n-side = Cathode; Depletion region = منطقة خالية من mobile carriers; Forward bias يضيق depletion region ويشغل diode; Reverse bias يوسع depletion region ويوقف التيار تقريباً; Silicon practical drop ≈ 0.7V
+
+1) PN Junction Formation - تكوين الوصلة
+عند وضع p-region بجانب n-region تتكون PN junction. في n-region يوجد electrons كثيرة، وفي p-region توجد holes كثيرة. بسبب اختلاف التركيز، تنتشر electrons من n إلى p، وتنتشر holes من p إلى n.
+قرب junction يحدث recombination بين electron وhole. بعد recombination تختفي mobile carriers ويبقى donor ions موجبة ناحية n وacceptor ions سالبة ناحية p.
+Formulas:
+Diode terminals - أطراف الدايود: p = Anode (A), n = Cathode (K)
+Easy method: أي سؤال PN junction ابدأ بالتسلسل: diffusion -> recombination -> ions -> depletion -> barrier.
+
+2) Depletion Region and Barrier Potential - منطقة الاستنزاف وجهد الحاجز
+Depletion region هي المنطقة القريبة من junction التي خلت تقريباً من carriers المتحركة. الشحنات الثابتة داخلها تولد electric field يعاكس diffusion.
+هذا المجال يصنع barrier أو wall يمنع carriers من العبور بسهولة. فرق الجهد الناتج يسمى barrier potential. قيمته تعتمد على doping وtemperature ونوع المادة.
+Formulas:
+Barrier potential - جهد الحاجز: VB = VT ln(NA ND / ni²)
+Thermal voltage - الجهد الحراري: VT ≈ 0.025V at 300K
+Easy method: Depletion region تكبر في reverse وتصغر في forward.
+
+3) Forward Bias - الانحياز الأمامي
+Forward bias يعني توصيل الموجب على anode والسالب على cathode. السالب يدفع electrons في n نحو junction، والموجب يدفع holes في p نحو junction.
+بذلك يقل barrier وتضيق depletion region. عندما يكون الجهد كافياً، تعبر carriers junction ويتكون forward current كبير.
+Formulas:
+Practical silicon diode - دايود سيليكون عملي: VD ≈ 0.7V
+Practical germanium diode - دايود جرمانيوم: VD ≈ 0.3V
+Series diode current - تيار دايود مع مقاومة: ID = (VS - VD)/R
+Easy method: في الحل: افترض diode ON، ضع VD=0.7V للسيليكون، واحسب current. لو current طلع موجب فالافتراض صح.
+
+4) Reverse Bias - الانحياز العكسي
+Reverse bias يعني توصيل الموجب على cathode والسالب على anode. هذا يسحب majority carriers بعيداً عن junction، فتتسع depletion region.
+يمر تيار صغير جداً بسبب minority carriers يسمى reverse saturation current. لو reverse voltage زاد جداً، يحدث breakdown. في diode عادي قد يتلف، وفي Zener يستخدم للتنظيم.
+Formulas:
+Reverse diode approximation - تقريب الدايود العكسي: ID ≈ 0
+Breakdown voltage - جهد الانهيار: VBR
+Easy method: في reverse، اعتبر الدايود open circuit إلا إذا السؤال ذكر breakdown أو Zener.
+
+5) V-I Characteristic and Models - المنحنى والنماذج
+منحنى V-I يوضح العلاقة بين VD وID. في forward، التيار قليل قبل barrier ثم يزيد بسرعة كبيرة. في reverse، التيار صغير حتى breakdown.
+نماذج الدايود: ideal model يعتبره short في forward وopen في reverse. practical model يضيف drop ثابت. complete model يضيف مقاومة داخلية.
+Formulas:
+Ideal diode - دايود مثالي: ON -> VD=0, OFF -> ID=0
+Practical diode - دايود عملي: ON -> VD≈0.7V for Si
+Forward resistance - المقاومة الأمامية: Rf = VD / ID at a point
+Easy method: اقرأ صيغة السؤال: ideal يعني VD=0، practical أو silicon يعني VD=0.7V.
+Examples:
+Q: VS=10V, R=2kΩ, silicon diode forward. احسب ID.
+A: ID=(10-0.7)/2000=4.65mA.
+Q: دايود عكسي في سلسلة مع مقاومة وبطارية 5V. ما التيار؟
+A: تقريباً صفر لأن diode open في reverse.
+
+================================================================================
+Week 3 - Diode Applications + BJT Intro
+Rectifiers, clippers, clampers, Zener, BJT structure, NPN modes
+Expected:
+Half-wave/full-wave/bridge rectifier; Zener regulator: keeps voltage ≈ VZ; BJT has E, B, C and types NPN/PNP; BEJ و BCJ هما junctions داخل BJT; Active/Saturation/Cutoff table
+
+1) Rectifiers - المقومات
+Rectifier يحول AC إلى pulsating DC. Half-wave rectifier يستخدم diode واحد، فيمرر نصف الدورة ويمنع النصف الآخر. الناتج نبضات وليس DC ثابت.
+Full-wave rectifier يستخدم نصفي الموجة. في bridge rectifier يمر التيار خلال دايودين كل نصف دورة، لذلك في practical bridge نخصم 2VD من peak.
+Formulas:
+Half-wave average - المتوسط: VDC ≈ Vm/π
+Full-wave average - المتوسط: VDC ≈ 2Vm/π
+Bridge peak output - خرج القمة في bridge: Vout,peak ≈ Vm - 2VD
+Easy method: ارسم اتجاه التيار في نصف الدورة الموجب ثم السالب، وحدد أي diode ON.
+
+2) Clipper, Clamper, and Zener - قص ونقل وتنظيم
+Clipper circuit يقطع جزءاً من waveform عند مستوى معين. قد يكون series أو parallel، وقد يكون biased clipper لو أضفنا battery لتحديد مستوى القطع.
+Clamper ينقل waveform لأعلى أو لأسفل بدون تغيير شكله تقريباً، باستخدام diode + capacitor + resistor. Zener diode يعمل في reverse breakdown ليحافظ على voltage ثابت تقريباً VZ.
+Formulas:
+Zener regulator - منظم زينر: VO ≈ VZ
+Zener current - تيار زينر: IZ = IS - IL
+Power rating - قدرة زينر: PZ = VZ IZ
+Easy method: في Zener: احسب تيار المقاومة المصدر، ثم اطرح تيار الحمل، الباقي هو IZ.
+
+3) BJT Structure - تركيب الترانزستور ثنائي القطبية
+BJT اختصار Bipolar Junction Transistor. كلمة bipolar لأنه يستخدم نوعي carriers: electrons وholes. يوجد نوعان: NPN مكون من n-p-n وPNP مكون من p-n-p.
+له ثلاث مناطق: emitter, base, collector. Emitter heavily doped لحقن carriers. Base رقيقة جداً وlightly doped لتسمح بمرور معظم carriers. Collector moderately doped ويجمع carriers ويتحمل power أكبر.
+Formulas:
+BJT terminals - الأطراف: Emitter (E), Base (B), Collector (C)
+NPN: n-p-n | PNP: p-n-p
+Easy method: تخيل emitter يرسل، base تتحكم، collector يجمع.
+
+4) BJT Junctions and Modes - وصلات ومناطق التشغيل
+داخل BJT يوجد junction بين base وemitter يسمى BEJ، وjunction بين base وcollector يسمى BCJ. حالة bias لكل junction تحدد mode.
+Active mode: BEJ forward وBCJ reverse، ويستخدم كمكبر. Saturation: BEJ forward وBCJ forward، ويعمل closed switch. Cutoff: الاثنين reverse، ويعمل open switch.
+Formulas:
+Active - تكبير: BEJ Forward, BCJ Reverse
+Saturation - مفتاح مغلق: BEJ Forward, BCJ Forward
+Cutoff - مفتاح مفتوح: BEJ Reverse, BCJ Reverse
+Easy method: احفظ الجدول: Active = F/R، Saturation = F/F، Cutoff = R/R.
+Examples:
+Q: ما نوع BJT الذي يحتوي n regions مفصولتين بp region؟
+A: NPN BJT.
+Q: ترانزستور NPN: BEJ forward وBCJ reverse. ما mode والتطبيق؟
+A: Active mode ويستخدم amplifier.
+
+================================================================================
+Week 4 - BJT Active Mode and Examples
+BJT simplified, active mode, current relations, problem solving
+Expected:
+شرح active mode خطوة خطوة; IC = βIB و IE = IC + IB; α = IC/IE و β = IC/IB; VBE≈0.7V for silicon NPN active; طريقة تحديد mode بالتحقق من junctions
+
+1) Active Mode Operation - تشغيل NPN في منطقة التكبير
+في NPN active mode نجعل BEJ forward: base أعلى من emitter تقريباً 0.7V. ونجعل BCJ reverse: collector أعلى من base.
+Emitter n+ heavily doped يحقن electrons كثيرة داخل base p. لأن base رقيقة وخفيفة التطعيم، نسبة صغيرة فقط تعمل recombination مع holes داخل base. معظم electrons تنجذب إلى collector بسبب الجهد الموجب هناك.
+Formulas:
+Active NPN conditions - شروط NPN active: VBE≈0.7V, VC > VB > VE
+Collector current - تيار المجمع: IC ≈ β IB
+Emitter current - تيار الباعث: IE = IC + IB
+Easy method: لو NPN active: emitter غالباً ground، base حوالي 0.7V، collector أعلى من base.
+
+2) Current Relations - علاقات التيارات
+Base current صغير لأنه يمثل الإلكترونات التي تعيد الاتحاد داخل base. Collector current كبير لأنه يمثل أغلب electrons التي وصلت إلى collector.
+β أو hFE هو current gain بين collector وbase. α هو النسبة بين collector وemitter، وغالباً قريب من 1 لأن IC قريب من IE.
+Formulas:
+Beta - معامل التكبير: β = IC / IB
+Alpha - ألفا: α = IC / IE
+Relation - العلاقة: α = β/(β+1), β = α/(1-α)
+Easy method: لو معاك IB وβ: احسب IC=βIB ثم IE=IC+IB. لو معاك IE وα: احسب IC=αIE.
+
+3) DC Analysis of BJT - تحليل دائرة ترانزستور
+في مسائل DC، ابدأ بفرض mode مناسب. غالباً نبدأ بactive لو circuit amplifier. استخدم VBE≈0.7V للسيليكون، ثم احسب IB من base loop، ثم IC=βIB.
+بعد ذلك احسب VC أو VCE من collector loop. أخيراً تحقق من الشرط: active يحتاج VCE أكبر من VCE(sat) تقريباً 0.2V وأن collector-base reverse. لو لم يتحقق، فالترانزستور saturation.
+Formulas:
+Base loop - حلقة القاعدة: IB = (VBB - VBE)/RB
+Collector loop - حلقة المجمع: VCE = VCC - IC RC
+Saturation check - تحقق التشبع: IC(sat) ≈ (VCC - VCE(sat))/RC
+Easy method: قارن IC(active)=βIB مع IC(sat). إذا IC(active) أكبر من IC(sat)، الترانزستور لا يستطيع أخذ هذا التيار ويدخل saturation.
+
+4) BJT as a switch - الترانزستور كمفتاح
+في digital circuits نستخدم BJT غالباً كمفتاح. Cutoff يعني no base current تقريباً، فيكون collector current صفر والمفتاح open. Saturation يعني base current كافٍ جداً، فيصبح VCE صغيراً والمفتاح closed.
+لتشغيل حمل، نختار RB بحيث يوفر base current كافية للتشبع. في التصميم نستخدم forced beta أقل من beta الحقيقي لضمان saturation.
+Formulas:
+Cutoff - قطع: IB≈0, IC≈0
+Saturation - تشبع: VCE(sat)≈0.2V
+Forced beta - بيتا إجبارية: βforced = IC(sat)/IB
+Easy method: للمفتاح: لا تحاول تخليه active. إما OFF: IB=0، أو ON قوي: IB كافٍ للتشبع.
+Examples:
+Q: VBB=5V, RB=10kΩ, β=100, VBE=0.7V. احسب IB وIC في active.
+A: IB=(5-0.7)/10k=0.43mA. IC=100×0.43mA=43mA.
+Q: لو VCC=10V وRC=1kΩ، هل IC=43mA ممكن active؟
+A: IC(sat)≈(10-0.2)/1k=9.8mA. لأن 43mA أكبر من الممكن، إذن transistor saturated.
+
+================================================================================
+Week 5 - Small Signal, AC Circuits, Thevenin
+Small signal model, AC analysis, Thevenin theorem
+Expected:
+Small signal = تغير صغير حول Q-point; في AC analysis: DC sources become ground, capacitors short في midband; Thevenin: Vth وRth; Common emitter يعطي phase shift 180°; gain calculations للمراحل
+
+1) Small Signal Concept - فكرة الإشارة الصغيرة
+الترانزستور amplifier يحتاج DC bias أولاً لوضعه عند Q-point في active region. بعد ذلك نضيف AC signal صغيرة. التيار والجهد يتحركان حول Q-point بدون خروج من active region.
+Small signal analysis يفصل DC عن AC. أولاً نحل DC للحصول على ICQ، ثم نستخرج parameters مثل re أو gm، ثم نحل AC للحصول على gain.
+Formulas:
+Thermal voltage - الجهد الحراري: VT≈25mV
+Emitter small-signal resistance - مقاومة الباعث الصغيرة: re≈25mV/IE
+Transconductance - الموصلية الانتقالية: gm=IC/VT
+Easy method: لا تبدأ AC قبل DC. لازم تعرف Q-point أو IC/IE الأول.
+
+2) AC Equivalent Circuit - الدائرة المكافئة AC
+في midband approximation، coupling capacitors وbypass capacitors تعتبر short للـ AC. مصادر DC مثل VCC تعتبر AC ground لأن جهدها ثابت لا يتغير مع الزمن.
+بعد تحويل الدائرة، نستخدم small-signal model للترانزستور. في common emitter، الخرج على collector يكون inverted بالنسبة للدخل، أي phase shift 180 degrees.
+Formulas:
+Voltage gain CE approximate - كسب الجهد: Av ≈ -RC/re إذا emitter bypassed
+Negative sign - الإشارة السالبة: 180° phase shift
+Input resistance - مقاومة الدخول: Rin(base)≈β re
+Easy method: في AC: capacitor short، DC source ground، transistor model، ثم حل مقاومات عادي.
+
+3) Thevenin Theorem - نظرية ثيفنن
+Thevenin يحول أي شبكة خطية ذات طرفين إلى مصدر جهد Vth على التوالي مع مقاومة Rth. يستخدم كثيراً لتبسيط bias network في BJT.
+لحساب Vth: افتح الحمل واحسب الجهد بين الطرفين. لحساب Rth: اقفل مصادر الجهد ideal إلى short وافتح مصادر التيار ideal إلى open، ثم احسب المقاومة المنظورة.
+Formulas:
+Vth - جهد ثيفنن: open-circuit voltage
+Rth - مقاومة ثيفنن: equivalent resistance with independent sources killed
+Divider bias: Vth = VCC R2/(R1+R2), Rth = R1 || R2
+Easy method: في voltage divider bias: حول R1,R2 إلى Vth وRth، وبعدها تعامل مع base loop أسهل.
+
+4) Solving amplifier questions - طريقة حل مكبرات
+الخطوة الأولى: DC bias لتحصل على ICQ أو IEQ. الثانية: احسب re أو gm. الثالثة: ارسم AC equivalent. الرابعة: احسب Rin وAv وRout.
+لو يوجد أكثر من stage، total voltage gain يساوي حاصل ضرب gains لكل stage، مع مراعاة loading بين المراحل.
+Formulas:
+Total gain - الكسب الكلي: Av,total = Av1 × Av2 × ...
+Decibel gain - الكسب بالديسيبل: Av(dB)=20log10|Av|
+Easy method: لو gain بالسالب، السالب يعني inversion فقط. magnitude هو مقدار التكبير.
+Examples:
+Q: IE=2mA. احسب re.
+A: re≈25mV/2mA=12.5Ω.
+Q: Av1=-20 وAv2=-5. احسب total gain والphase.
+A: Av,total=100. الإشارتان السالبتان تعني inversion مرتين، فالخرج النهائي in phase مع الدخل.
+
+================================================================================
+Week 6 - BJT Modes, Q-Point, Configurations, Multistage, Op-Amp
+BJT regions, load line, amplifier configurations, operational amplifiers
+Expected:
+Q-point على load line; CE/CB/CC characteristics; Multistage gain multiplication; Ideal op-amp rules: i+=i-=0, v+=v- with feedback; Inverting, non-inverting, summing, differential, integrator, follower formulas
+
+1) Q-Point and Load Line - نقطة التشغيل وخط الحمل
+Q-point هي نقطة التشغيل DC للترانزستور بدون AC input. يجب اختيارها داخل active region بحيث تسمح للإشارة بالتأرجح لأعلى ولأسفل بدون clipping.
+Load line يأتي من collector loop: VCE = VCC - IC RC. عند IC=0 يكون VCE=VCC. وعند VCE=0 يكون IC=VCC/RC. نرسم الخط بين النقطتين، وQ-point يقع عليه.
+Formulas:
+Collector loop - حلقة المجمع: VCE = VCC - IC RC
+Cutoff point - نقطة القطع: IC=0, VCE=VCC
+Saturation point - نقطة التشبع: VCE≈0, IC≈VCC/RC
+Easy method: أفضل Q-point للتكبير الخطي غالباً في منتصف load line تقريباً.
+
+2) BJT Configurations - توصيلات الترانزستور
+يوجد ثلاث configurations أساسية: Common Emitter, Common Base, Common Collector. كلمة common تعني الطرف المشترك بين input وoutput.
+Common Emitter يعطي voltage gain وcurrent gain كبيرين وphase shift 180°. Common Base له input resistance قليلة جداً وvoltage gain كبير. Common Collector يسمى emitter follower، voltage gain تقريباً 1، input resistance عالية، output resistance منخفضة، ويستخدم buffer.
+Formulas:
+CE - مشترك الباعث: high voltage gain, high current gain, 180° shift
+CB - مشترك القاعدة: voltage gain high, current gain < 1
+CC - مشترك المجمع: Av≈1, buffer
+Easy method: لو مطلوب buffer: اختار common collector. لو مطلوب amplification عام: common emitter.
+
+3) Multistage Amplifier - مكبر متعدد المراحل
+عندما لا يكفي gain مرحلة واحدة، نربط مراحل متعددة. خرج المرحلة الأولى يدخل المرحلة الثانية. يجب الانتباه إلى loading: input resistance للمرحلة التالية قد تسحب جزءاً من signal.
+في أبسط مسائل المنهج، total gain هو حاصل ضرب gains. إذا كانت gains بالديسيبل، نجمعها بدلاً من الضرب.
+Formulas:
+Av,total = Av1 × Av2 × Av3
+Gain in dB total - الديسيبل الكلي: A(dB)total = A1(dB)+A2(dB)+...
+Easy method: بالنسبة للعلامة: عدد المراحل inverting لو فردي -> output inverted، لو زوجي -> output in phase.
+
+4) Ideal Op-Amp Basics - أساسيات المكبر العملياتي
+Op-amp له دخلان: inverting (-) و non-inverting (+)، وخرج واحد. في ideal op-amp: input current يساوي صفر تقريباً، open-loop gain لا نهائي، input resistance لا نهائية، output resistance صفر.
+مع negative feedback، القاعدة الذهبية: v+ ≈ v-. هذا لا يعني أن الطرفين short فعلياً؛ بل virtual short لأن feedback يجبر الفرق بينهما تقريباً صفر.
+Formulas:
+Ideal input currents - تيارات الدخل: i+ = i- = 0
+Virtual short with negative feedback - قصر تخيلي: v+ ≈ v-
+Output relation open-loop - خرج مفتوح: vo = Aol(v+ - v-)
+Easy method: في مسائل op-amp ideal: لا يدخل current للأطراف، وv-=v+ إذا feedback سالب موجود.
+
+5) Op-Amp Circuits - دوائر الأوب أمب المهمة
+Inverting amplifier يدخل signal على الطرف السالب عبر Rin، والطرف الموجب على ground. الكسب سالب: output inverted. Non-inverting يدخل signal على الطرف الموجب والكسب موجب أكبر أو يساوي 1.
+Summing amplifier يجمع عدة inputs غالباً بإشارات سالبة في inverting configuration. Differential amplifier يخرج فرق بين إشارتين. Integrator يستخدم capacitor في feedback فيكون الخرج تكامل الدخل. Voltage follower هو non-inverting gain = 1 ويستخدم buffer.
+Formulas:
+Inverting - مكبر عاكس: Av = vo/vi = -Rf/Rin
+Non-inverting - غير عاكس: Av = 1 + Rf/R1
+Summing inverting - جامع عاكس: vo = -Rf(v1/R1 + v2/R2 + ... )
+Differential - مكبر فرق: vo = (R2/R1)(v2 - v1) when ratios matched
+Integrator - مكامل: vo = -(1/RC) ∫vi dt
+Voltage follower - تابع جهد: vo = vi
+Easy method: حدد مكان input: لو على (-) غالباً sign سالب. لو على (+) non-inverting sign موجب.
+Examples:
+Q: Inverting op-amp: Rf=100kΩ وRin=10kΩ وVin=0.2V. احسب Vout.
+A: Av=-100/10=-10. Vout=-2V.
+Q: Non-inverting: Rf=9kΩ وR1=1kΩ. احسب gain.
+A: Av=1+9/1=10.
+
+================================================================================
+Week 7 - FET and JFET
+FET basics, JFET structure, operation regions, transfer characteristic
+Expected:
+FET unipolar and voltage-controlled; Terminals: Gate, Source, Drain; JFET gate-source junction reverse-biased and IG≈0; Ohmic / Constant current / Cutoff regions; Shockley equation
+
+1) FET vs BJT - الفرق الأساسي
+FET هو Field Effect Transistor. بخلاف BJT الذي يعتمد على electron وholes ويسمى bipolar، FET يعتمد على نوع واحد من carriers في القناة، لذلك يسمى unipolar device.
+FET device يتحكم فيه الجهد وليس التيار. الجهد بين gate وsource يغير عرض channel وبالتالي يتحكم في drain current. لأن gate reverse-biased تقريباً، input current صغير جداً وinput resistance عالية.
+Formulas:
+FET terminals - أطراف FET: Gate (G), Source (S), Drain (D)
+Voltage-controlled - تحكم بالجهد: VGS controls ID
+Gate current - تيار البوابة: IG ≈ 0
+Easy method: BJT: base current controls collector current. FET: gate voltage controls drain current.
+
+2) JFET Structure - تركيب JFET
+JFET له نوعان: n-channel وp-channel. في n-channel JFET توجد bar من n-type semiconductor تصل بين source وdrain، وعلى الجانبين مناطق p-type متصلة معاً لتكوين gate.
+في n-channel، التيار التقليدي ID غالباً من drain إلى source، والcarriers الحقيقية electrons تتحرك بالعكس. gate-source junction يجب أن تكون reverse biased لكي لا يدخل gate current تقريباً.
+Formulas:
+n-channel JFET: channel carriers are electrons
+p-channel JFET: channel carriers are holes
+Always reverse-biased gate-source junction - وصلة البوابة عكسية
+Easy method: في n-channel، VGS يكون صفر أو سالب. لو gate أصبح موجباً جداً ستصبح junction forward وهذا ليس تشغيل JFET العادي.
+
+3) JFET Operation Regions - مناطق التشغيل
+عند VGS=0 وVDS صغير، يزداد ID تقريباً خطياً مع VDS؛ هذه ohmic region وتستخدم كvoltage controlled resistor.
+مع زيادة VDS، تزيد reverse bias بين gate وdrain، فتتسع depletion region قرب drain وتضيق القناة. عند نقطة معينة يحدث pinch-off. بعد pinch-off، يصبح ID تقريباً ثابتاً رغم زيادة VDS؛ هذه constant current region وتستخدم في amplifiers. إذا جعلنا VGS سالباً كفاية، تنغلق القناة ويحدث cutoff.
+Formulas:
+Ohmic region - منطقة أومية: ID proportional to VDS
+Pinch-off voltage - جهد الاختناق: VP
+IDSS - تيار القناة عند VGS=0 بعد pinch-off
+Cutoff - القطع: VGS = VGS(off), ID≈0
+Easy method: التحكم الحقيقي في ID يتم غالباً بتغيير VGS وليس VDS في constant-current region.
+
+4) Transfer Curve and Shockley Equation - منحنى النقل
+Transfer characteristic يربط ID بVGS عند التشغيل في constant current region. عندما VGS=0 يكون ID=IDSS. عندما VGS=VGS(off) يكون ID≈0.
+لـ n-channel JFET يكون VGS(off) قيمة سالبة. كلما جعلت VGS أكثر سالبية، تضيق القناة ويقل ID.
+Formulas:
+Shockley equation - معادلة شوكلي: ID = IDSS(1 - VGS/VGS(off))²
+At VGS=0 - عند صفر: ID = IDSS
+At VGS=VGS(off) - عند القطع: ID = 0
+Easy method: انتبه للإشارات: في n-channel، VGS(off) سالب. عوض بالإشارة كما هي ولا تحولها لموجب إلا لو فاهم.
+Examples:
+Q: n-channel JFET: IDSS=12mA, VGS(off)=-6V, VGS=-3V. احسب ID.
+A: ID=12mA(1-(-3/-6))²=12(1-0.5)²=3mA.
+Q: ما تطبيق constant current region؟
+A: Amplifier لأن ID يثبت تقريباً بالنسبة لـVDS ويتحكم فيه VGS.
+
+================================================================================
+Week 8 - Logic Gates, Boolean Algebra, Adders
+Basic gates, universal gates, SOP/POS, NAND/NOR, 4-bit design, half/full adder
+Expected:
+Truth tables للبوابات الأساسية; NAND و NOR universal; Boolean identities + De Morgan; SOP/POS من truth table; Half adder and full adder equations
+
+1) Digital Basics and Logic Gates - أساسيات الديجيتال
+Digital electronics تتعامل مع مستويات منطقية discrete: 0 و1. عادة 0 يمثل LOW و1 يمثل HIGH. Logic gate يأخذ inputs ثنائية ويعطي output ثنائي حسب operation.
+AND يعطي 1 فقط إذا كل inputs =1. OR يعطي 1 إذا أي input =1. NOT يعكس القيمة. NAND هو NOT AND، وNOR هو NOT OR. XOR يعطي 1 إذا inputs مختلفة. XNOR يعطي 1 إذا inputs متساوية.
+Formulas:
+AND - و: Y=A·B
+OR - أو: Y=A+B
+NOT - عكس: Y=A'
+XOR - اختلاف: Y=A⊕B=A'B+AB'
+XNOR - تساوي: Y=(A⊕B)'=AB+A'B'
+Easy method: XOR = different. XNOR = same.
+
+2) Boolean Algebra and De Morgan - الجبر البولياني
+Boolean algebra هي قواعد تبسيط expressions المنطقية. العمليات الأساسية: AND بالضرب، OR بالجمع، NOT بالشرطة.
+De Morgan مهم جداً عند تحويل gates أو التبسيط: نفي حاصل الضرب يساوي مجموع النفي، ونفي المجموع يساوي حاصل ضرب النفي.
+Formulas:
+Identity - الهوية: A+0=A, A·1=A
+Null - الصفر/الواحد المسيطر: A+1=1, A·0=0
+Idempotent - التكرار: A+A=A, A·A=A
+Complement - المكمل: A+A'=1, A·A'=0
+De Morgan: (AB)'=A'+B'
+De Morgan: (A+B)'=A'B'
+Easy method: عند وجود شرطة فوق قوس: اكسر القوس، غير العملية AND<->OR، واعكس كل متغير.
+
+3) SOP and POS - تمثيل الدوال
+SOP يعني Sum of Products: نجمع حدود AND. نستخدمه غالباً من الصفوف التي فيها output=1 في truth table. كل صف output=1 يعطي minterm.
+POS يعني Product of Sums: نضرب حدود OR. نستخدمه غالباً من الصفوف التي فيها output=0 في truth table. كل صف output=0 يعطي maxterm.
+Formulas:
+SOP - مجموع حدود الضرب: F = m1 + m2 + ...
+POS - حاصل ضرب المجاميع: F = M1 · M2 · ...
+Minterm rule - قاعدة minterm: 0 -> complemented, 1 -> uncomplemented
+Maxterm rule - قاعدة maxterm: 0 -> uncomplemented, 1 -> complemented
+Easy method: SOP من الones. POS من الzeros.
+
+4) NAND and NOR Universal Gates - البوابات العامة
+NAND وNOR اسمهم universal لأننا نستطيع تنفيذ أي circuit باستخدام NAND فقط أو NOR فقط. لتنفيذ NOT باستخدام NAND، اربط المدخلين معاً: A NAND A = A'.
+باستخدام De Morgan نستطيع تحويل AND/OR إلى NAND أو NOR. في الامتحان، لو طلب design using NAND فقط، حول التعبير إلى شكل يناسب NAND-NAND غالباً من SOP. ولو NOR فقط، استخدم POS غالباً.
+Formulas:
+NOT by NAND - عكس بناند: A' = A NAND A
+AND by NAND - AND بناند: AB = (A NAND B) NAND (A NAND B)
+OR by NAND: A+B = A' NAND B'
+NOT by NOR - عكس بنور: A' = A NOR A
+OR by NOR: A+B = (A NOR B) NOR (A NOR B)
+AND by NOR: AB = A' NOR B'
+Easy method: SOP أسهل مع NAND-NAND. POS أسهل مع NOR-NOR.
+
+5) Half Adder and Full Adder - الجامع النصفي والكامل
+Half adder يجمع bitين A وB ويخرج Sum وCarry. Sum يكون 1 عندما A وB مختلفين، لذلك Sum=XOR. Carry يكون 1 فقط عندما A وB الاثنين 1، لذلك Carry=AND.
+Full adder يجمع A وB وCin. يمكن بناؤه من two half adders وOR للcarry. Sum = A⊕B⊕Cin. Carry = AB + Cin(A⊕B).
+Formulas:
+Half adder sum - مجموع نصف جامع: S=A⊕B
+Half adder carry - حمل نصف جامع: C=A B
+Full adder sum - مجموع جامع كامل: S=A⊕B⊕Cin
+Full adder carry - حمل جامع كامل: Cout=AB+Cin(A⊕B)=AB+ACin+BCin
+Easy method: في addition: Sum = XOR pattern، Carry = majority of inputs في full adder.
+Examples:
+Q: اكتب truth table لـ XOR.
+A: 00->0, 01->1, 10->1, 11->0.
+Q: Full adder inputs A=1, B=1, Cin=0. ما S وCout؟
+A: 1+1+0=2 binary = 10، إذن S=0 وCout=1.
+
+================================================================================
+Week 9 - Combinational Circuits, Subtractors, Decoder
+Combinational circuits, half/full subtractor, design using half subtractor, decoders, K-map method
+Expected:
+Combinational circuit output depends only on current inputs; Half subtractor: Diff=A⊕B, Borrow=A'B; Full subtractor equations; Decoder n-to-2^n; K-map simplification
+
+1) Combinational Circuits - الدوائر التوافقية
+Combinational circuit هي دائرة خرجها يعتمد فقط على القيم الحالية للمدخلات، ولا يوجد memory. أمثلة: adders, subtractors, decoders, encoders, multiplexers, demultiplexers, comparators.
+طريقة التصميم العامة: افهم المسألة، حدد inputs/outputs، اكتب truth table، استخرج SOP أو POS، بسط expression، ثم ارسم gates.
+Formulas:
+General design steps - خطوات التصميم: Problem -> Inputs/Outputs -> Truth table -> Boolean expression -> Simplification -> Circuit
+Easy method: أي design digital ابدأ بtruth table. الجدول هو نصف الحل.
+
+2) Half Subtractor - الطارح النصفي
+Half subtractor يطرح bit واحد B من bit واحد A. له خرجان: Difference وBorrow. Difference يكون مثل XOR لأن الفرق 1 عندما A وB مختلفان. Borrow يحدث فقط عندما A=0 وB=1 لأننا نحتاج نستلف.
+إذن Borrow = A'B. هذه من أهم المعادلات لأنها مش موجودة في بعض أجزاء الكتاب حسب كلامك.
+Formulas:
+Half subtractor difference - الفرق: D = A⊕B
+Half subtractor borrow - الاستلاف: Bout = A'B
+Easy method: Borrow في half subtractor يظهر في حالة واحدة فقط: 0 - 1.
+
+3) Full Subtractor - الطارح الكامل
+Full subtractor يطرح B وBorrow-in من A. المدخلات: A, B, Bin. المخرجات: Difference, Bout.
+Difference = A⊕B⊕Bin. Borrow out يكون 1 عندما لا يكفي A لطرح B وBin. صيغة شائعة: Bout = A'B + A'Bin + B Bin. ويمكن كتابتها Bout = A'(B+Bin)+B Bin.
+Formulas:
+Full subtractor difference - فرق الطارح الكامل: D=A⊕B⊕Bin
+Full subtractor borrow - الاستلاف: Bout=A'B + A'Bin + B Bin
+Alternative - صيغة بديلة: Bout=A'(B+Bin)+B Bin
+Easy method: Difference في full subtractor مثل full adder sum: XOR للثلاثة. Borrow له حالات عندما A صغير بالنسبة للمطلوب طرحه.
+
+4) Full Subtractor using Half Subtractors - بناء الطارح الكامل
+يمكن بناء full subtractor من two half subtractors وOR gate. الأول يطرح B من A فينتج D1=A⊕B وB1=A'B. الثاني يطرح Bin من D1 فينتج D=D1⊕Bin وB2=D1'Bin.
+Borrow النهائي يساوي B1 OR B2. هذا التصميم مهم لأنه يربط بين بلوكات صغيرة لبناء circuit أكبر.
+Formulas:
+First HS: D1=A⊕B, B1=A'B
+Second HS: D=D1⊕Bin, B2=D1'Bin
+Final borrow: Bout=B1+B2
+Easy method: ارسم two HS وراء بعض: الأول A,B والثاني D1,Bin، ثم OR للborrow.
+
+5) Decoder and K-map - الديكودر وكارنو
+Decoder يحول n inputs إلى 2^n outputs. كل output يمثل minterm واحد. مثلاً 2-to-4 decoder له inputs A,B وأربعة outputs: Y0=A'B', Y1=A'B, Y2=AB', Y3=AB.
+Karnaugh Map أو K-map طريقة رسومية لتبسيط Boolean functions. نضع ones في الخانات حسب truth table، ثم نعمل groups بأحجام powers of 2: 1,2,4,8. كلما كبرت المجموعة قل عدد المتغيرات في الحد.
+Formulas:
+Decoder outputs - خرج 2x4: Y0=A'B', Y1=A'B, Y2=AB', Y3=AB
+K-map groups - مجموعات كارنو: 1, 2, 4, 8, ...
+Rule - قاعدة: المتغير الذي يتغير داخل group يتم حذفه
+Easy method: في K-map: اجمع أكبر groups ممكنة، واسمح باللف حول الأطراف لأن الخريطة Gray code.
+Examples:
+Q: Half subtractor A=0, B=1. احسب Diff وBorrow.
+A: Diff=1 لأن 0⊕1=1. Borrow=1 لأن A'B=1×1=1.
+Q: 2-to-4 decoder input A=1,B=0. أي output active؟
+A: Y2=AB'=1، إذا active-high decoder.
+
+================================================================================
+Week 10 - Flip-Flops and Registers
+Sequential circuits, latches, flip-flops, SR/D/JK/T, registers
+Expected:
+Sequential circuits have memory; Latch level-triggered, flip-flop edge-triggered; SR invalid state; D flip-flop stores D; JK removes invalid state, T toggles; Registers use flip-flops to store multiple bits
+
+1) Sequential Circuits - الدوائر التتابعية
+Sequential circuit خرجها يعتمد على current inputs وعلى previous state. لذلك تحتوي memory. الفرق الأساسي بينها وبين combinational circuits هو وجود feedback أو storage element.
+أمثلة sequential: latches, flip-flops, counters, registers, memories. Clock يستخدم لتنظيم لحظة تغيير state.
+Formulas:
+Combinational - توافقي: Output = f(current inputs)
+Sequential - تتابعي: Output = f(current inputs, previous state)
+State - الحالة: stored information
+Easy method: لو في memory أو clock، غالباً sequential.
+
+2) Latch vs Flip-Flop - الفرق بين latch و FF
+Latch غالباً level-triggered: يتغير طالما enable/clock في level معين. Flip-flop edge-triggered: يتغير فقط عند edge الصاعد أو الهابط للclock.
+في timing diagrams، ركز على edge المطلوب. لو positive edge-triggered، لا تنظر إلا للحظات rising edge.
+Formulas:
+Positive edge - الحافة الصاعدة: low -> high
+Negative edge - الحافة الهابطة: high -> low
+Characteristic notation - الحالة التالية: Q(n+1)
+Easy method: في رسم timing، ضع دوائر صغيرة على edges ثم اقرأ input عندها فقط.
+
+3) SR, D, JK, T Flip-Flops - الأنواع
+SR flip-flop له S=set وR=reset. إذا S=1,R=0 يصبح Q=1. إذا S=0,R=1 يصبح Q=0. إذا S=0,R=0 يحتفظ بالحالة. في NOR SR latch، S=R=1 invalid.
+D flip-flop يحل مشكلة invalid بإدخال واحد: Q(next)=D عند clock edge. JK flip-flop يشبه SR لكن J=K=1 يؤدي إلى toggle بدلاً من invalid. T flip-flop إذا T=1 يعمل toggle، وإذا T=0 يحفظ الحالة.
+Formulas:
+SR: S=1,R=0 -> Set; S=0,R=1 -> Reset; S=0,R=0 -> Hold
+D flip-flop - فليب فلوب D: Q(n+1)=D
+JK: J=K=1 -> Toggle
+T flip-flop - فليب فلوب T: Q(n+1)=Q⊕T
+Easy method: D = Data/store. T = Toggle. JK = SR مطور بدون invalid.
+
+4) Registers - المسجلات
+Register هو مجموعة flip-flops لتخزين عدة bits. لتخزين n bits نحتاج n flip-flops. كل flip-flop يخزن bit واحدة.
+أنواع registers حسب طريقة الدخول والخروج: SISO serial in serial out، SIPO serial in parallel out، PISO parallel in serial out، PIPO parallel in parallel out. Parallel أسرع في القراءة/الكتابة لكنه يحتاج خطوط أكثر. Serial يحتاج خطوط أقل لكنه أبطأ.
+Formulas:
+Number of flip-flops - عدد الفليب فلوب: n bits -> n FFs
+SISO: Serial In Serial Out
+SIPO: Serial In Parallel Out
+PISO: Parallel In Serial Out
+PIPO: Parallel In Parallel Out
+Easy method: احفظ الاسم من اتجاه البيانات: Serial يعني bit وراء bit، Parallel يعني كل bits معاً.
+Examples:
+Q: D flip-flop positive edge: D=1 عند rising edge. ما Q بعد edge؟
+A: Q يصبح 1.
+Q: Register 8-bit يحتاج كام flip-flop؟
+A: 8 flip-flops، لأن كل FF يخزن bit واحدة.

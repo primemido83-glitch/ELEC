@@ -1,0 +1,44 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Electronics V5 - بنك أسئلة</title><link rel="stylesheet" href="assets/style.css">  <link rel="stylesheet" href="assets/v7_smooth.css">
+</head><body><div class="layout"><aside class="sidebar"><div class="brand">بنك أسئلة V5<small>حل الأول، بعدين افتح الإجابة</small></div><ul class="nav"><li><a href="index.html">الرئيسية</a></li><li><a href="bonus_tools.html">إضافات V5</a></li><li><a href="printable_cheatsheet.html">Cheat Sheet</a></li></ul><div class="box callout-yellow">قسّم الحل: Analog ثم Digital. ماتفتحش الحل إلا بعد محاولة.</div></aside><main class="main"><section class="bonus-hero"><h1>بنك أسئلة إضافي من عندي</h1><p>الأسئلة دي مش مجرد حفظ؛ كل مجموعة بتقيس مهارة معينة. افتح الإجابة بعد ما تكتب حلك.</p><button class="btn no-print" onclick="window.print()">اطبع بنك الأسئلة</button></section>
+<section class="week question-bank"><h2>Part A - Semiconductors</h2>
+<details class="q"><summary>1) عرف intrinsic semiconductor واذكر شرط carriers.</summary><p>Intrinsic semiconductor هو شبه موصل نقي بدون impurities. الشرط: n = p = ni.</p></details>
+<details class="q"><summary>2) لماذا Si و Ge tetravalent؟</summary><p>لأن كل منهما لديه 4 valence electrons في الغلاف الخارجي، فيكوّن 4 covalent bonds.</p></details>
+<details class="q"><summary>3) n-type: من هم majority و minority carriers؟</summary><p>Majority: electrons. Minority: holes.</p></details>
+<details class="q"><summary>4) p-type: من هم majority و minority carriers؟</summary><p>Majority: holes. Minority: electrons.</p></details>
+<details class="q"><summary>5) إذا n=10^16 cm^-3 و ni=1.5×10^10، احسب p.</summary><p>p=ni²/n=(1.5×10^10)²/10^16=2.25×10^4 cm^-3.</p></details>
+</section>
+<section class="week question-bank"><h2>Part B - Diodes</h2>
+<details class="q"><summary>6) اشرح depletion region.</summary><p>منطقة قرب junction خالية تقريباً من mobile charges، تحتوي ions ثابتة وتكوّن electric field يمنع استمرار diffusion.</p></details>
+<details class="q"><summary>7) Forward bias يعمل إيه في depletion width؟</summary><p>يقلل عرض depletion region ويخفض barrier، فيمر تيار كبير.</p></details>
+<details class="q"><summary>8) Reverse bias يعمل إيه؟</summary><p>يزيد depletion region، ويجعل التيار صغيراً جداً بسبب minority carriers.</p></details>
+<details class="q"><summary>9) Vs=12V, R=3kΩ, Si diode ON. ID؟</summary><p>ID=(12-0.7)/3000=3.77mA.</p></details>
+<details class="q"><summary>10) Zener 5.1V يعمل regulator امتى؟</summary><p>عندما يكون reverse biased ويدخل breakdown region بتيار أعلى من minimum knee current وأقل من maximum rating.</p></details>
+</section>
+<section class="week question-bank"><h2>Part C - BJT and JFET</h2>
+<details class="q"><summary>11) BJT active mode junction conditions؟</summary><p>BEJ forward biased و BCJ reverse biased.</p></details>
+<details class="q"><summary>12) BJT saturation conditions؟</summary><p>BEJ forward و BCJ forward. يستخدم closed switch.</p></details>
+<details class="q"><summary>13) BJT cutoff conditions؟</summary><p>BEJ reverse و BCJ reverse. يستخدم open switch.</p></details>
+<details class="q"><summary>14) إذا β=100 و IB=20µA، احسب IC active.</summary><p>IC=βIB=100×20µA=2mA.</p></details>
+<details class="q"><summary>15) JFET لماذا unipolar؟</summary><p>لأنه يعتمد على نوع واحد من carriers في التوصيل: electrons في n-channel أو holes في p-channel.</p></details>
+<details class="q"><summary>16) IDSS=10mA, VGS=-2V, VGSoff=-5V. احسب ID.</summary><p>ID=10(1-(-2/-5))²=10(0.6)²=3.6mA.</p></details>
+</section>
+<section class="week question-bank"><h2>Part D - Op-Amp</h2>
+<details class="q"><summary>17) اكتب قاعدتين للـ ideal op-amp مع negative feedback.</summary><p>I+=I-=0 و V+=V-.</p></details>
+<details class="q"><summary>18) Inverting amplifier: Rf=10k, Rin=2k, Vin=0.4V.</summary><p>Gain=-Rf/Rin=-5. Vo=-2V.</p></details>
+<details class="q"><summary>19) Non-inverting gain formula؟</summary><p>Av=1+Rf/R1.</p></details>
+<details class="q"><summary>20) Voltage follower gain؟</summary><p>Av=1، يستخدم buffer.</p></details>
+</section>
+<section class="week question-bank"><h2>Part E - Digital</h2>
+<details class="q"><summary>21) AND gate output is 1 when?</summary><p>عندما كل inputs = 1.</p></details>
+<details class="q"><summary>22) OR gate output is 0 when?</summary><p>عندما كل inputs = 0.</p></details>
+<details class="q"><summary>23) XOR equation?</summary><p>A⊕B = A'B + AB'.</p></details>
+<details class="q"><summary>24) Half adder equations?</summary><p>S=A⊕B, C=AB.</p></details>
+<details class="q"><summary>25) Full adder equations?</summary><p>S=A⊕B⊕Cin, Cout=AB+Cin(A⊕B).</p></details>
+<details class="q"><summary>26) Half subtractor equations?</summary><p>D=A⊕B, Borrow=A'B.</p></details>
+<details class="q"><summary>27) Full subtractor equations?</summary><p>D=A⊕B⊕Bin, Bout=A'B + A'Bin + B Bin.</p></details>
+<details class="q"><summary>28) لماذا NAND universal؟</summary><p>لأن NOT و AND و OR يمكن تكوينهم باستخدام NAND فقط، ومنهم نكوّن أي function.</p></details>
+<details class="q"><summary>29) D flip-flop characteristic equation؟</summary><p>Qnext = D عند clock edge.</p></details>
+<details class="q"><summary>30) T flip-flop behavior؟</summary><p>T=0: hold. T=1: toggle.</p></details>
+</section>
+<section class="footer"><p>ارجع لصفحة V5 Bonus لو عايز تعرف كل سؤال بيتحل بإيه.</p></section></main></div>  <script src="assets/v7_smooth.js"></script>
+</body></html>

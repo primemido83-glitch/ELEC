@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronics V5 - إضافات من عندي</title>
+<link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/v7_smooth.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand">⚡ V5 Bonus<small>حاجات زيادة من عندي للمذاكرة والحل</small></div>
+  <ul class="nav">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="detailed_notes.html">الشرح التفصيلي</a></li>
+    <li><a href="bonus_tools.html#exam-plan">خطة ليلة الامتحان</a></li>
+    <li><a href="bonus_tools.html#classifier">مشخص السؤال</a></li>
+    <li><a href="bonus_tools.html#mistakes">غلطات قاتلة</a></li>
+    <li><a href="bonus_tools.html#templates">قوالب الحل</a></li>
+    <li><a href="bonus_tools.html#flashcards">فلاش كاردز</a></li>
+    <li><a href="bonus_tools.html#calculators">Mini Tools</a></li>
+    <li><a href="question_bank.html">بنك أسئلة V5</a></li>
+    <li><a href="printable_cheatsheet.html">Cheat Sheet للطباعة</a></li>
+  </ul>
+  <div class="box callout-blue"><b>الفكرة:</b><p>مش شرح منهج بس؛ دي أدوات تجيب بيها الدرجة: تعرف السؤال نوعه إيه، تمشي على خطوات ثابتة، وتتجنب الأخطاء.</p></div>
+</aside>
+<main class="main">
+<section class="bonus-hero">
+<h1>إضافات V5 من عندي: ذاكر بذكاء مش بكتر</h1>
+<p>الصفحة دي معمولة عشان قبل الامتحان ماتتوهش. فيها خطة مذاكرة، مشخّص للسؤال، قوالب حل جاهزة، أخطاء متكررة، فلاش كاردز، وMini tools تحسبلك بعض القوانين بسرعة.</p>
+<div class="bonus-strip"><span class="bonus-chip">Exam mode</span><span class="bonus-chip">Decision trees</span><span class="bonus-chip">Common traps</span><span class="bonus-chip">Flashcards</span><span class="bonus-chip">Mini calculators</span></div>
+<div class="toolbar no-print"><button class="btn" onclick="window.print()">اطبع الصفحة</button><a class="btn" href="question_bank.html">افتح بنك الأسئلة</a><a class="btn" href="printable_cheatsheet.html">افتح Cheat Sheet</a></div>
+</section>
+
+<section class="week" id="exam-plan"><h2>1) خطة ليلة الامتحان حسب وقتك</h2>
+<p class="subtitle">اختار الخطة حسب عدد الساعات اللي فاضلة. ماتذاكرش كله بنفس العمق لو الوقت ضيق.</p>
+<div class="grid">
+<div class="card"><h4>لو فاضل 3 ساعات</h4><ol><li>30 دقيقة: Diode + BJT modes.</li><li>35 دقيقة: Op-Amp formulas.</li><li>45 دقيقة: Logic gates + add/sub + decoder.</li><li>40 دقيقة: Flip-flop/register timing.</li><li>30 دقيقة: حل أسئلة من بنك V5.</li></ol></div>
+<div class="card"><h4>لو فاضل 6 ساعات</h4><ol><li>ساعة: Semiconductors + Diode.</li><li>ساعة ونص: BJT + JFET.</li><li>ساعة: Op-Amp + Thevenin.</li><li>ساعة ونص: Digital + K-map + combinational.</li><li>ساعة: امتحان تدريبي وتصحيح أخطاء.</li></ol></div>
+<div class="card"><h4>لو فاضل يوم كامل</h4><ol><li>صباحاً: Analog كامل بفهم ورسومات.</li><li>بعد الظهر: مسائل Analog.</li><li>المساء: Digital كامل.</li><li>آخر ساعتين: Cheat sheet + flashcards + بنك أسئلة.</li></ol></div>
+</div>
+<div class="box callout-yellow"><b>قاعدة ذهبية:</b> أي قانون تحفظه لازم تحفظ معاه 3 حاجات: اسم القانون بالإنجليزي، معناه بالعربي، وإمتى أستخدمه.</div>
+</section>
+
+<section class="week" id="classifier"><h2>2) مشخّص نوع السؤال - Question Classifier</h2>
+<p class="subtitle">اقرأ نص السؤال ودور على الكلمات المفتاحية. الكلمة هتقولك تمشي على أنهي طريق.</p>
+<div class="route-grid">
+<div class="route-card"><h4>كلمة: intrinsic / extrinsic / doping</h4><p>ده Semiconductors. اسأل: هل العينة pure؟ هل فيها donors أو acceptors؟</p><div class="route-line">ابدأ بـ n = p = ni لو intrinsic.</div><div class="route-line">لو n-type: n≈ND ثم p=ni²/n.</div><div class="route-line">لو p-type: p≈NA ثم n=ni²/p.</div></div>
+<div class="route-card"><h4>كلمة: forward / reverse / anode / cathode</h4><p>ده Diode biasing.</p><div class="route-line">قارن VA و VK.</div><div class="route-line">VA &gt; VK غالباً ON.</div><div class="route-line">استخدم VD=0.7V لو Silicon practical.</div></div>
+<div class="route-card"><h4>كلمة: Zener / regulator / VZ</h4><p>ده Zener regulation.</p><div class="route-line">احسب V بدون زينر أولاً.</div><div class="route-line">لو Vnode ≥ VZ الزينر في breakdown/regulation.</div><div class="route-line">Vo≈VZ واحسب IZ.</div></div>
+<div class="route-card"><h4>كلمة: β / IB / IC / saturation</h4><p>ده BJT DC mode.</p><div class="route-line">احسب IB.</div><div class="route-line">احسب IC(active)=βIB.</div><div class="route-line">احسب IC(sat) من collector circuit.</div><div class="route-line">لو active أكبر من sat: Saturation.</div></div>
+<div class="route-card"><h4>كلمة: IDSS / VP / VGS(off)</h4><p>ده JFET.</p><div class="route-line">استخدم Shockley: ID=IDSS(1 - VGS/VGSoff)².</div><div class="route-line">لو VGS=0: ID=IDSS تقريباً في constant-current.</div><div class="route-line">لو VGS=VGSoff: Cutoff.</div></div>
+<div class="route-card"><h4>كلمة: inverting / non-inverting / virtual ground</h4><p>ده Op-Amp.</p><div class="route-line">تأكد negative feedback.</div><div class="route-line">اكتب V+=V- و I+=I-=0.</div><div class="route-line">طبق KCL عند input node.</div></div>
+<div class="route-card"><h4>كلمة: SOP / POS / minterms / K-map</h4><p>ده Boolean simplification.</p><div class="route-line">SOP من صفوف F=1.</div><div class="route-line">POS من صفوف F=0.</div><div class="route-line">في K-map: اعمل أكبر groups ممكنة.</div></div>
+<div class="route-card"><h4>كلمة: clock / edge / Qnext / register</h4><p>ده Sequential logic.</p><div class="route-line">حدد edge أو level.</div><div class="route-line">اقرأ inputs عند لحظة clock فقط.</div><div class="route-line">طبق جدول SR/D/JK/T.</div></div>
+</div>
+</section>
+
+<section class="week" id="mistakes"><h2>3) أخطاء قاتلة متكررة</h2>
+<table class="light-table"><thead><tr><th>الغلط</th><th>التصحيح</th><th>مثال سريع</th></tr></thead><tbody>
+<tr><td>تخلط بين electron current و conventional current</td><td>في الحلول الدائرية استخدم التيار التقليدي من + إلى -، والدايود من A إلى K في forward.</td><td>السهم في diode symbol يوضح اتجاه conventional current.</td></tr>
+<tr><td>تستخدم 0.7V دائماً حتى لو السؤال قال ideal</td><td>لو ideal: VD=0. لو practical silicon: VD≈0.7V.</td><td>اقرأ أول سطر في السؤال.</td></tr>
+<tr><td>تحكم على BJT saturation من β فقط</td><td>لازم تقارن IC(active) مع IC(sat).</td><td>IC(active)=βIB، و IC(sat) من VCC و RC.</td></tr>
+<tr><td>تنسى أن gate current في JFET تقريباً صفر</td><td>IG≈0 بسبب reverse bias.</td><td>مقاومات gate لا يسري فيها تيار تقريباً لو DC gate مفتوحة.</td></tr>
+<tr><td>تعمل K-map groups صغيرة</td><td>ابدأ دائماً بأكبر groups: 8 ثم 4 ثم 2 ثم 1.</td><td>كلما كبر group قل عدد المتغيرات في الحد.</td></tr>
+<tr><td>تقرأ flip-flop input في أي وقت</td><td>في edge-triggered اقرأ input عند edge فقط.</td><td>بين edges، Q ثابت.</td></tr>
+<tr><td>تنسى borrow في full subtractor</td><td>Borrow out يعتمد على A وB وBin.</td><td>Bout = A'B + A'Bin + B Bin.</td></tr>
+<tr><td>تنسى أن summing op-amp inverting يعطي إشارة سالبة</td><td>Vo = -Rf(V1/R1 + V2/R2 + ...).</td><td>لو المقاومات متساوية: Vo = -(V1+V2+...).</td></tr>
+</tbody></table>
+</section>
+
+<section class="week" id="templates"><h2>4) قوالب حل جاهزة تكتبها في الامتحان</h2>
+<div class="grid">
+<div class="card"><h4>Template: Diode circuit</h4><ol><li>Assume diode state.</li><li>Replace diode by equivalent model.</li><li>Apply KVL/KCL.</li><li>Check current direction and voltage condition.</li><li>State final diode state.</li></ol></div>
+<div class="card"><h4>Template: Zener regulator</h4><ol><li>Remove Zener and find node voltage.</li><li>Compare with VZ.</li><li>If regulating: Vo=VZ.</li><li>I=(Vin-VZ)/R.</li><li>IL=VZ/RL, IZ=I-IL, PZ=VZ IZ.</li></ol></div>
+<div class="card"><h4>Template: BJT active/saturation</h4><ol><li>Find base current IB.</li><li>Calculate IC=βIB.</li><li>Find maximum collector current from circuit.</li><li>Compare.</li><li>Use correct VCE: active variable, saturation ≈0.2V.</li></ol></div>
+<div class="card"><h4>Template: JFET Shockley</h4><ol><li>Write given: IDSS, VGS(off), VGS.</li><li>Check signs. For n-channel VGS is negative.</li><li>Use ID=IDSS(1-VGS/VGSoff)^2.</li><li>Use VDS=VDD-ID RD if required.</li><li>Check operation region.</li></ol></div>
+<div class="card"><h4>Template: Op-Amp</h4><ol><li>Negative feedback? then V+=V-.</li><li>Input currents zero.</li><li>Write KCL at summing node.</li><li>Solve for Vo.</li><li>Check sign: inverting is negative.</li></ol></div>
+<div class="card"><h4>Template: Digital design</h4><ol><li>Define inputs/outputs.</li><li>Truth table.</li><li>SOP/POS.</li><li>Simplify.</li><li>Draw gates or implement NAND/NOR.</li></ol></div>
+</div>
+</section>
+
+<section class="week" id="memory"><h2>5) Mnemonics - حاجات تحفظك بسرعة</h2>
+<div class="grid">
+<div class="card"><h4>Diode</h4><p><b>A أعلى من K</b> يعني الطريق مفتوح. Anode Positive = Forward.</p></div>
+<div class="card"><h4>NPN</h4><p><b>Not Pointing iN</b>: سهم NPN خارج. في active: base أعلى من emitter بـ 0.7 تقريباً.</p></div>
+<div class="card"><h4>PNP</h4><p><b>Pointing iN Proudly</b>: سهم PNP داخل. كل polarities عكس NPN.</p></div>
+<div class="card"><h4>JFET</h4><p><b>Gate is Greatly isolated</b>: IG تقريباً صفر، فـ input impedance عالي.</p></div>
+<div class="card"><h4>Op-Amp</h4><p><b>Virtual short not real short</b>: V+=V- لكن مفيش تيار داخل الأطراف.</p></div>
+<div class="card"><h4>K-map</h4><p><b>Group big, terms small</b>: كل ما group تكبر التعبير يبسط.</p></div>
+</div>
+</section>
+
+<section class="week" id="flashcards"><h2>6) فلاش كاردز سريعة</h2><p class="subtitle">اضغط على الكارت عشان تقلبه.</p>
+<div class="grid">
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">Intrinsic semiconductor؟</div><div class="back">شبه موصل نقي بدون impurities، وفيه n=p=ni.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">Forward diode condition؟</div><div class="back">Anode أعلى من Cathode، والـ depletion region تقل.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">BJT Active mode؟</div><div class="back">BEJ forward و BCJ reverse. يستخدم كمكبر.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">BJT Cutoff؟</div><div class="back">BEJ reverse و BCJ reverse. يعمل open switch.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">JFET is voltage-controlled ليه؟</div><div class="back">لأن VGS يتحكم في ID، وIG تقريباً صفر.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">Universal gates؟</div><div class="back">NAND و NOR، لأن ممكن نبني منهم أي logic function.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">Half adder outputs؟</div><div class="back">Sum=A⊕B, Carry=AB.</div></div>
+<div class="card flashcard" onclick="this.classList.toggle('flipped')"><div class="front">D flip-flop؟</div><div class="back">عند clock edge: Qnext = D.</div></div>
+</div>
+</section>
+
+<section class="week" id="calculators"><h2>7) Mini Tools للمراجعة السريعة</h2>
+<div class="grid">
+<div class="card"><h4>Diode current calculator</h4><label>Vs (V)<input class="mini-input" id="d_vs" value="5"></label><label>R (ohm)<input class="mini-input" id="d_r" value="1000"></label><label>Vd (V)<input class="mini-input" id="d_vd" value="0.7"></label><button class="btn" onclick="calcDiode()">احسب</button><div class="mini-result" id="d_out"></div></div>
+<div class="card"><h4>Zener quick check</h4><label>Vin<input class="mini-input" id="z_vin" value="16"></label><label>R series (ohm)<input class="mini-input" id="z_r" value="1000"></label><label>Vz<input class="mini-input" id="z_vz" value="10"></label><label>RL (ohm)<input class="mini-input" id="z_rl" value="1200"></label><button class="btn" onclick="calcZener()">احسب</button><div class="mini-result" id="z_out"></div></div>
+<div class="card"><h4>JFET Shockley</h4><label>IDSS (mA)<input class="mini-input" id="j_idss" value="8"></label><label>VGS<input class="mini-input" id="j_vgs" value="-2"></label><label>VGS(off)<input class="mini-input" id="j_off" value="-4"></label><button class="btn" onclick="calcJFET()">احسب</button><div class="mini-result" id="j_out"></div></div>
+<div class="card"><h4>Inverting op-amp</h4><label>Vin<input class="mini-input" id="o_vin" value="0.2"></label><label>Rf<input class="mini-input" id="o_rf" value="10000"></label><label>Rin<input class="mini-input" id="o_rin" value="1000"></label><button class="btn" onclick="calcOp()">احسب</button><div class="mini-result" id="o_out"></div></div>
+<div class="card"><h4>Binary to Decimal</h4><label>Binary<input class="mini-input" id="b_bin" value="1011"></label><button class="btn" onclick="calcBin()">حوّل</button><div class="mini-result" id="b_out"></div></div>
+<div class="card"><h4>Pomodoro Timer</h4><div class="timerBox" id="timer">25:00</div><button class="btn" onclick="startTimer(25)">25 دقيقة</button><button class="btn" onclick="startTimer(5)">5 دقائق</button><button class="btn" onclick="stopTimer()">إيقاف</button><div class="mini-result">استخدمه: 25 دقيقة مذاكرة + 5 راحة. بعد 4 مرات خد راحة أطول.</div></div>
+</div>
+</section>
+
+<section class="week" id="extra-practice"><h2>8) تدريب ذكي: حل قبل ما تشوف الإجابة</h2>
+<div class="question-bank">
+<details class="q"><summary>س1: Silicon diode في series مع R=2kΩ و Vs=10V. احسب ID.</summary><p>Practical Si: VD≈0.7V. ID=(10-0.7)/2000=4.65mA.</p></details>
+<details class="q"><summary>س2: n-type عنده ND=10^16 و ni=1.5×10^10. احسب minority holes.</summary><p>n≈ND. p=ni²/n=(1.5×10^10)²/10^16=2.25×10^4 cm^-3.</p></details>
+<details class="q"><summary>س3: Half subtractor outputs?</summary><p>Difference=A⊕B. Borrow=A'B.</p></details>
+<details class="q"><summary>س4: D flip-flop عند edge و D=0. Qnext؟</summary><p>Qnext=D=0.</p></details>
+<details class="q"><summary>س5: Inverting amplifier Rf=20k, Rin=5k, Vin=0.5V. Vo؟</summary><p>Gain=-Rf/Rin=-4. Vo=-2V.</p></details>
+</div>
+</section>
+
+<section class="footer"><p>V5 Bonus جاهز. استخدمه بعد الشرح التفصيلي عشان تثبت الحل وتقلل الغلطات.</p></section>
+</main></div>
+<script>
+function val(id){return parseFloat(document.getElementById(id).value)||0}
+function calcDiode(){let vs=val('d_vs'),r=val('d_r'),vd=val('d_vd');let i=(vs-vd)/r;document.getElementById('d_out').innerHTML = i>0 ? `ID = ${(i*1000).toFixed(3)} mA. الدايود ON لو الاتجاه صحيح.` : `التيار طلع سالب، غالباً فرض ON غلط والدايود OFF.`}
+function calcZener(){let vin=val('z_vin'),r=val('z_r'),vz=val('z_vz'),rl=val('z_rl');let vopen=vin*rl/(r+rl); if(vopen<vz){document.getElementById('z_out').innerHTML=`V بدون زينر = ${vopen.toFixed(2)}V < Vz. الزينر مش regulating و Vo≈${vopen.toFixed(2)}V.`;return} let I=(vin-vz)/r, IL=vz/rl, IZ=I-IL;document.getElementById('z_out').innerHTML=`Regulating: Vo≈${vz}V, I=${(I*1000).toFixed(2)}mA, IL=${(IL*1000).toFixed(2)}mA, IZ=${(IZ*1000).toFixed(2)}mA.`}
+function calcJFET(){let idss=val('j_idss'),vgs=val('j_vgs'),off=val('j_off');let id=idss*Math.pow(1-vgs/off,2);document.getElementById('j_out').innerHTML=`ID = ${id.toFixed(3)} mA باستخدام Shockley equation.`}
+function calcOp(){let vin=val('o_vin'),rf=val('o_rf'),rin=val('o_rin');let vo=-(rf/rin)*vin;document.getElementById('o_out').innerHTML=`Gain = ${(-rf/rin).toFixed(2)}, Vo = ${vo.toFixed(3)} V.`}
+function calcBin(){let s=document.getElementById('b_bin').value.trim(); if(!/^[01]+$/.test(s)){document.getElementById('b_out').innerHTML='اكتب binary صحيح مكون من 0 و 1 فقط.';return} document.getElementById('b_out').innerHTML=`${s}₂ = ${parseInt(s,2)}₁₀`}
+let timerInt=null, remain=0;function renderTimer(){let m=Math.floor(remain/60),s=remain%60;document.getElementById('timer').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function startTimer(min){stopTimer();remain=min*60;renderTimer();timerInt=setInterval(()=>{remain--; if(remain<=0){stopTimer(); alert('خلصت الفترة! خد راحة أو راجع اللي ذاكرتُه.')} renderTimer()},1000)}function stopTimer(){if(timerInt)clearInterval(timerInt);timerInt=null}
+</script>
+  <script src="assets/v7_smooth.js"></script>
+</body></html>
